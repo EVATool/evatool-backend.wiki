@@ -1,7 +1,7 @@
-* [About EVATool](/Home) 
+* [About EVATool](./) 
 * Development Model
 * Cross-Cutting Concerns
-   * Architecture Style
+   * [Architecture Style](./Architecture-Style)
    * APIs
    * Eventing
    * DevOps
