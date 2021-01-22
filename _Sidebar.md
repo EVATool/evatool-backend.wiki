@@ -6,7 +6,7 @@
    * Eventing
    * DevOps
 * Subdomains
-   * Analysis(./Analysis)
+   * Analysis
    * Impact
    * Requirement
    * Scenario
