@@ -5,7 +5,7 @@
    * [APIs](./APIs)
    * Eventing
    * DevOps
-      * [Testing Automation with Maven](./DevOps/Testing-Automation-with-GitHub-Actions)
+      * [Testing Automation with GitHub Actions](./DevOps/Testing-Automation-with-GitHub-Actions)
 * Subdomains
    * [Analysis](./Analysis)
    * Impact
