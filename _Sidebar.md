@@ -3,7 +3,7 @@
 * Cross-Cutting Concerns
    * [Architecture Style](./Architecture-Style)
    * [APIs](./APIs)
-      * [JSON vs XML](./JsonXml.md) 
+      * [JSON vs XML](./JsonXml) 
    * Eventing
    * DevOps
       * [Testing Automation with GitHub Actions](./DevOps-Testing-Automation-with-GitHub-Actions)
