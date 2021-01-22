@@ -1,4 +1,4 @@
-* [About EVATool](/Home.md) 
+* [About EVATool](/Home) 
 * Development Model
 * Cross-Cutting Concerns
    * Architecture Style
