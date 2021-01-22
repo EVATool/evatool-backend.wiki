@@ -1,16 +1,16 @@
 * [About EVATool](.) 
 * Development Model
 * Cross-Cutting Concerns
-    * [Architecture Style](./Architecture-Style.md)
-    * [APIs](./APIs.md)
-        * [JSON vs XML](./JsonXml.md)
+    * [Architecture Style](./Architecture-Style)
+    * [APIs](./APIs)
+        * [JSON vs XML](./JsonXml)
     * Eventing
-    * [DevOps](./DevOps.md)
-        * [Testing Automation with GitHub Actions](./DevOps-Testing-Automation-with-GitHub-Actions.md)
-        * [Hosting](./Hosting.md)
+    * [DevOps](./DevOps)
+        * [Testing Automation with GitHub Actions](./DevOps-Testing-Automation-with-GitHub-Actions)
+        * [Hosting](./Hosting)
 * Subdomains
-    * [Analysis](./Analysis.md)
-    * [Impact](./Impact.md)
-    * [Requirement](./DomainModelRequirements.md)
+    * [Analysis](./Analysis)
+    * [Impact](./Impact)
+    * [Requirement](./DomainModelRequirements)
     * Scenario
 
