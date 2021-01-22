@@ -7,7 +7,7 @@
    * DevOps
       * [Testing Automation with Maven](./DevOps/Testing Automation with GitHub Actions)
 * Subdomains
-   * Analysis
+   * [Analysis](./Analysis)
    * Impact
    * Requirement
    * Scenario
