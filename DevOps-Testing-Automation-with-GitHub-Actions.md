@@ -39,7 +39,7 @@ on:
     branches: [ main ]
 ```
 
-This GA in triggered *on* the *push* event to the *main* branch.
+This GA is triggered *on* the *push* event to the *main* branch.
 
 ```
 jobs:
