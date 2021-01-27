@@ -1,4 +1,4 @@
-Custom Spring Event
+# Custom Spring Event
 ```
 public class CustomSpringEvent extends ApplicationEvent {
     private String message;
@@ -13,7 +13,10 @@ public class CustomSpringEvent extends ApplicationEvent {
 }
 ```
 
-Custom Event Publisher
+
+***
+
+# Custom Event Publisher
 ```
 @Component
 public class CustomSpringEventPublisher {
@@ -27,8 +30,9 @@ public class CustomSpringEventPublisher {
     }
 }
 ```
+***
 
-Custom Event Listener
+# Custom Event Listener
 ```
 @Component
 public class CustomSpringEventListener implements ApplicationListener<CustomSpringEvent> {
