@@ -20,5 +20,5 @@ documentation.
 The following example shows the difference between both build-files of a maven- and a gradle project. Both versions have 
 their advantages and disadvantages.
 
-![Maven vs Gradle](assets/maven vs gradle.png)  
+![Maven vs. Gradle](assets/maven_vs_gradle.png)  
 https://miro.medium.com/max/700/1*JFMnZ7hLx94LlZ6p-29PbA.png
