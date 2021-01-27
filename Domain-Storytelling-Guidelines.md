@@ -13,6 +13,6 @@
 * Choose a pictogram that represents a work object/piece of information that the actor does something with
 * Connect the actor and the work object with an arrow. Name the arrow according to the activity
 * If the activity involves another actor, draw another arrow from the work object to that actor. Often, a preposition (e.g. to, with) makes a good name for the arrow
-* A complete guide with an example can be found here: [Domain Storytelling](https://domainstorytelling.org/#dst-explained)
+* a detailed description with an example can be found here: [Domain Storytelling](https://domainstorytelling.org/#dst-explained)
 
 Basic Syntax: **subject - predicate - object**
