@@ -6,6 +6,7 @@
         * [JSON vs XML](./JsonXml)
     * [Eventing](./Eventing)
         * [Spring Eventing](./Spring-Eventing)
+        * [Spring Eventing](./Domain-Storytelling-Guidelines)
     * [DevOps](./DevOps)
         * [Testing Automation with GitHub Actions](./DevOps-Testing-Automation-with-GitHub-Actions)
         * [Hosting](./Hosting)
