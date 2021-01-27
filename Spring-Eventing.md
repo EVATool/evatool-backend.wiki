@@ -3,7 +3,7 @@ The following is a short guideline when you want to publish or receive events:
 
 ### Publish Events
 * Create a custom event for your domain
-* Use @Autowired to get an instance of the base ApplicationEventPublisher which you can use to send the event using its .publishEvent method or impement your own, if you want to apply some transformations to the data
+* Use @Autowired to get an instance of the base ApplicationEventPublisher which you can use to send the event using its .publishEvent method or implement your own, if you want to apply some transformations to the data
 
 ### Listening to Events
 * Create a custom event listener for your domain
