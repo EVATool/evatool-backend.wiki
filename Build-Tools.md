@@ -16,10 +16,6 @@ documentation.
 | Understanding          | XML: Easy to learn.                                                                   | Groovy: Very complex and hard to learn and integrate into real-world-projects.                                                                                                                                                                                                                                             |
 | Prominence             | Many Developer are already familiar with XML.                                         | Unfamiliar for many Developer, specific training possible.
 
-
-
-
-
 The following example shows the difference between both build-files of a maven- and a gradle project. Both versions have 
 their advantages and disadvantages.
 ![Maven vs. Gradle](assets/maven_vs_gradle.png)  
