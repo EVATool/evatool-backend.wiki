@@ -7,7 +7,7 @@ Events can be tested within the spring framework. The following shows a small ex
 There are three classes required:
 - an Event that is published by the publisher
 - a Publisher that publishes the event
-- a Listener that receives the event that it listenes for
+- a Listener that receives the event that it listens for
 
 StakeholderInsertedEvent.java
 
