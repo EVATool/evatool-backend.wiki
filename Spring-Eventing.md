@@ -39,9 +39,7 @@ public class CustomSpringEventPublisher {
     private ApplicationEventPublisher applicationEventPublisher;
 
     public void publishCustomEvent(final String message) {
-        System.out.println("Publishing custom event: " + message);
-        CustomSpringEvent customSpringEvent = new CustomSpringEvent(this, message);
-        applicationEventPublisher.publishEvent(customSpringEvent);
+        applicationEventPublisher.publishEvent(new CustomSpringEvent(this, message));
     }
 }
 ```
@@ -61,11 +59,6 @@ public class CustomSpringEventListener implements ApplicationListener<CustomSpri
         // Deserializing Message JSON
         Gson gson = new Gson();
         DemoJSON2 receivedJSON = gson.fromJson(event.getMessage(), DemoJSON2.class);
-
-        // Print formatted JSON
-        System.out.println("Beautifying JSON...");
-        System.out.println(receivedJSON.toString());
-        System.out.println();
     }
 }
 ```
