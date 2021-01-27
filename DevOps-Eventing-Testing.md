@@ -129,7 +129,7 @@ public class AsynchronousSpringEventsConfig {
 This turns all communication to asynchronous. This is acceptable because all events will be asynchronous. If you want to temporarily
 disable asynchronous events and switch back to synchronous events, just comment the *@Configuration* annotation.
 
-A test that works for asynchronous events also works for synchronous events. This is not true vice-versa. An asynchronous event test
+A test that works for asynchronous events also works for synchronous events. This is not true vice versa. An asynchronous event test
 looks like this.
 
 ```
@@ -143,7 +143,7 @@ public void testOnApplicationEvent_PublishEvent_ReceivesPublishedEventOnce() thr
 ```
 
 The additions are the *throws InterruptedException* method signature and the call of *Thread.sleep(100);*. The time the thread 
-sleeps might depend on the workload of the listener in the test.
+has to sleep for the test to pass might depend on the workload of the listener.
 
 
 
