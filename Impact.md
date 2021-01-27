@@ -1,5 +1,3 @@
-# Impact
-
 ## Wireframe
 
 ![Wireframe](assets/impact_wireframe.png)
