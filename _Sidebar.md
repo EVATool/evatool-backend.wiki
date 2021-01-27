@@ -12,5 +12,5 @@
     * [Analysis](./Analysis)
     * [Impact](./Impact)
     * [Requirement](./DomainModelRequirements)
-    * Scenario
+    * [Variants](./Variants]
 
