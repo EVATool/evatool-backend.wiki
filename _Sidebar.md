@@ -4,7 +4,8 @@
     * [Architecture Style](./Architecture-Style)
     * [APIs](./APIs)
         * [JSON vs XML](./JsonXml)
-    * Eventing
+    * [Eventing](./Eventing)
+        * [Spring Eventing](./Spring-Eventing)
     * [DevOps](./DevOps)
         * [Testing Automation with GitHub Actions](./DevOps-Testing-Automation-with-GitHub-Actions)
         * [Hosting](./Hosting)
@@ -12,5 +13,5 @@
     * [Analysis](./Analysis)
     * [Impact](./Impact)
     * [Requirement](./DomainModelRequirements)
-    * Scenario
+    * [Variants](./Variants)
 
