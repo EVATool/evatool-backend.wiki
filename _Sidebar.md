@@ -4,6 +4,7 @@
     * [Architecture Style](./Architecture-Style)
     * [APIs](./APIs)
         * [JSON vs XML](./JsonXml)
+        * [API Style](./ApiStyle)
     * [Eventing](./Eventing)
         * [Spring Eventing](./Spring-Eventing)
         * [Domain Storytelling Guidelines](./Domain-Storytelling-Guidelines)
