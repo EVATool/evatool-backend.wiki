@@ -1,28 +1,31 @@
 # Api Style
 
 The Decision is that Rest must be used as api style. In the following you can find a small comparison between Rest and GraphQl.
+The choice is to use Rest level 3, because of the possibility to refer resources via URL. For the given Use case this might be 
+a good option to refer other domains (eg. a Requirement refers to the domain of stakeholders to give further information not given by the 
+called Api).
 
+Down the page a comparison between Rest and GraphQl is given.
 
 ## How to get all Requirements from the Server
 
 ### With Rest:
 ```
 @RestController
- public class RequirementsController {
+public class RequirementsController {
        @Autowired
-            private RequirementRepository requirementRepository; 
+       private RequirementRepository requirementRepository; 
             
-            @GetMapping("/requirement")
-            public List<Requirement> getRequirementList() {
-               return requirementRepository.findAll();     
-            }
-            
-            @GetMapping("/requirement/{id}")
-            public Optional<Requirement> getRequirementById(@PathVariable UUID id) {
-               return requirementRepository.findById(id);     
-            }
-
+       @GetMapping("/requirement")
+       public List<Requirement> getRequirementList() {
+           return requirementRepository.findAll();     
        }
+            
+       @GetMapping("/requirement/{id}")
+       public Optional<Requirement> getRequirementById(@PathVariable UUID id) {
+            return requirementRepository.findById(id);     
+       }
+}
 ```
 
 ### With GraphQL:
@@ -192,7 +195,7 @@ the answer looks like:
 
 ### Main disadvantage of GraphQl:
 
-The goal of the project is to have a modulith. However the main goal of GraphQl is to provide a schema over the entire Application. Therefore the use of an third party framework
+The goal of the project is to have a modulith. However the main goal of GraphQl is to provide a schema over the entire Application. Therefore, the use of a third party framework
 would be necessary or the use of an API Gateway would be required. 
 ![GraphQl](assets/graphql.png)
 
@@ -202,7 +205,7 @@ would be necessary or the use of an API Gateway would be required.
 
 |                               | **Rest** | GraphQl |
 |-------------------------------|------|---------|
-| Usability                     |  x   |         |
+| Usability                     |  x   |         |  
 | existing Documentation        |  x   |    x    |
 | Standards                     |      |    x    |
 | fullfill all relevant aspects |  x   |    x    |
@@ -210,7 +213,33 @@ would be necessary or the use of an API Gateway would be required.
 |||
 |Resolution|4|4
 
+### Usability
+In terms of usability rest is the better choice, because most of the participating developers
+are experienced with the use of Rest. However, the differences are not too big.
+
+### existing Documentation
+For both Api styles a documentation can be found:
+* [GraphQL Documentaion](https://graphql.org/learn/queries/) 
+* eg. [Springboot Rest](https://spring.io/guides/gs/rest-service/)
+
+### Standards
+In terms of standards GraphQl would be the better choice, because it is standardised and has an exact 
+definition on how to use and implement. Though Rest is a common used api style, therefore an understanding of how to use Rest exists.
+
+### fullfill all relevant aspects
+Both compared api styles offer the necessities to build a functional API. However, the decision to use a modulith architecture would bring some little disadvantages on behalf
+of GraphQl. As mentioned above an API Gateway would be required. 
+
+### safty
+
+The safety is not a relevant aspect of the decision between Rest and GraphQl, because both api styles work with the same safety protocols. Therefore, no 
+differences can be mentioned here.
+
+
+### Conclusion
 Both api styles could be used in this case. 
 Due to Experiences with Rest the decision is that **Rest** must be used. The Decision is based on the priorities of the aspects.
 Usability is much more relevant for us than the standards. The example implementation of GraphQl can be found in the proof of Concept.
+
+
 
