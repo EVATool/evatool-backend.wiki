@@ -241,5 +241,17 @@ Both api styles could be used in this case.
 Due to Experiences with Rest the decision is that **Rest** must be used. The Decision is based on the priorities of the aspects.
 Usability is much more relevant for us than the standards. The example implementation of GraphQl can be found in the proof of Concept.
 
+# Differences between Rest level 2 and level 3
 
+Rest level 3 includes all functionalities of rest level 2:
+
+- HTTP Methods (eg. Post, Put, ...)
+- HTTP headers (eg. for authentication)
+- Query parameters 
+- Status Codes
+
+In addition to this level 3 offers:
+
+- Hypermedia Controls
+- Versioning
 
