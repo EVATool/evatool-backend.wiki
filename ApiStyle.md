@@ -2,10 +2,12 @@
 
 The Decision is that Rest must be used as api style. In the following you can find a small comparison between Rest and GraphQl.
 The choice is to use Rest level 3, because of the possibility to refer resources via URL. For the given Use case this might be 
-a good option to refer other domains (eg. a Requirement refers to the domain of stakeholders to give further information not given by the 
+a good option to refer other domains (e.g. a Requirement refers to the domain of stakeholders to give further information not given by the 
 called Api).
 
-Down the page a comparison between Rest and GraphQl is given.
+
+
+Down the page a comparison between Rest and GraphQl is given. After that the differences between the rest levels are shown.
 
 ## How to get all Requirements from the Server
 
@@ -245,8 +247,8 @@ Usability is much more relevant for us than the standards. The example implement
 
 Rest level 3 includes all functionalities of rest level 2:
 
-- HTTP Methods (eg. Post, Put, ...)
-- HTTP headers (eg. for authentication)
+- HTTP Methods (e.g. Post, Put, ...)
+- HTTP headers (e.g. for authentication)
 - Query parameters 
 - Status Codes
 
