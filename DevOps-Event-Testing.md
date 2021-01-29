@@ -1,4 +1,4 @@
-# Eventing Testing
+# Event Testing
 
 Events can be tested within the spring framework. The following shows a small example how to test events by both:
 - validating that the desired events are published, and received by the desired listeners the correct amount of times

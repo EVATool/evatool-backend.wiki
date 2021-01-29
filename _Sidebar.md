@@ -13,7 +13,7 @@
         * [Testing Automation with GitHub Actions](./DevOps-Testing-Automation-with-GitHub-Actions)
         * [Hosting](./Hosting)
         * [Build-Tools](./Build-Tools)
-        * [Eventing Testing](./DevOps-Eventing-Testing)
+        * [Eventing Testing](./DevOps-Event-Testing)
 * Subdomains
     * [Analysis](./Analysis)
     * [Impact](./Impact)
