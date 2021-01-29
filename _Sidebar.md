@@ -14,6 +14,7 @@
         * [Hosting](./Hosting)
         * [Build-Tools](./Build-Tools)
         * [Event Testing](./DevOps-Event-Testing)
+        * [Repo structure](./Repo-structure)
 * Subdomains
     * [Analysis](./Analysis)
     * [Impact](./Impact)
