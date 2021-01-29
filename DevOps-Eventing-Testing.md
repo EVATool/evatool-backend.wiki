@@ -144,7 +144,3 @@ public void testOnApplicationEvent_PublishEvent_ReceivesPublishedEventOnce() thr
 
 The additions are the *throws InterruptedException* method signature and the call of *Thread.sleep(100);*. The time the thread 
 has to sleep for the test to pass might depend on the workload of the listener.
-
-
-
-
