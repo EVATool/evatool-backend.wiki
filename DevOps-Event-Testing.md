@@ -1,5 +1,7 @@
 # Event Testing
 
+![Event Publisher Listener](assets/devops-event-testing.png)
+
 Events can be tested within the spring framework. The following shows a small example how to test events by both:
 - validating that the desired events are published, and received by the desired listeners the correct amount of times
 - validating the correct execution of code in the components (preprocessing in publisher, event - execution in listener)
