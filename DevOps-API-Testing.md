@@ -80,8 +80,7 @@ public class StakeholderRestServiceImpl implements StakeholderRestService {
 
     @Override
     public Stakeholder getStakeholderById(String id) throws EntityNotFoundException, IdNullException {
-        var stakeholder = stakeholderRepository.findById(id).orElse(null);
-        return stakeholder;
+        return stakeholderRepository.findById(id).orElse(null);
     }
 
     @Override
