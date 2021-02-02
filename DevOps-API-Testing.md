@@ -32,7 +32,6 @@ public class StakeholderRestServiceTest {
     @Test
     public void testGetStakeholderById_ExistingStakeholder_ReturnStakeholder() throws Exception {
         // given
-        var stakeholderMapper = new StakeholderMapper();
         var stakeholder = getStakeholder();
 
         // when
@@ -49,7 +48,6 @@ public class StakeholderRestServiceTest {
     @Test
     public void testInsertStakeholder_InsertedStakeholder_ReturnInsertedStakeholder() throws Exception {
         // given
-        var stakeholderMapper = new StakeholderMapper();
         var stakeholder = getStakeholder();
         stakeholder.setId(UUID.randomUUID().toString());
 
@@ -215,6 +213,28 @@ public class StakeholderRestControllerTest {
 ```
 
 ## Other classes
+
+Stakeholder.java
+
+```
+@Entity(name = "STAKEHOLDER")
+@Table(name = "STAKEHOLDER")
+public class Stakeholder {
+    @Getter
+    @Setter
+    @Id
+    private String id;
+
+    @Getter
+    @Setter
+    @Column(name = "NAME", nullable = false)
+    private String name;
+
+    public Stakeholder() {
+
+    }
+}
+```
 
 StakeholderRepository.java
 
