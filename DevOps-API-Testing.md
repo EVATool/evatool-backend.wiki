@@ -29,9 +29,6 @@ public class StakeholderRestServiceTest {
     @MockBean
     private StakeholderRestService stakeholderRestService;
 
-    @Autowired
-    private StakeholderRestController stakeholderRestController;
-
     @Test
     public void testGetStakeholderById_ExistingStakeholder_ReturnStakeholder() throws Exception {
         // given
@@ -217,3 +214,55 @@ public class StakeholderRestControllerTest {
     }
 }
 ```
+
+## Other classes
+
+StakeholderRepository.java
+
+```
+@Repository
+public interface StakeholderRepository extends CrudRepository<Stakeholder, String> {
+
+    public Optional<Stakeholder> findByName(String name);
+
+}
+```
+
+StakeholderDto.java
+
+```
+public class StakeholderDto {
+    @Getter
+    @Setter
+    private String id;
+
+    @Getter
+    @Setter
+    private String name;
+}
+```
+
+StakeholderMapper.java
+
+```
+public class StakeholderMapper {
+    private ModelMapper modelMapper = new ModelMapper();
+
+    public Stakeholder fromDto(StakeholderDto stakeholderDto) {
+        return modelMapper.map(stakeholderDto, Stakeholder.class);
+    }
+
+    public StakeholderDto toDto(Stakeholder stakeholder) {
+        return modelMapper.map(stakeholder, StakeholderDto.class);
+    }
+}
+```
+
+
+
+
+
+
+
+
+
