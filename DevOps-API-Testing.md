@@ -227,7 +227,7 @@ public class Stakeholder {
 
     @Getter
     @Setter
-    @Column(name = "NAME", nullable = false)
+    @Column(name = "NAME")
     private String name;
 
     public Stakeholder() {
