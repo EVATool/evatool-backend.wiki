@@ -3,26 +3,26 @@
 ![Rest API Design](assets/devops-api-testing.png)
 
 Testing a Rest API is done in three steps:
-- Test the (StakeholderService) Service interface by mocking the output it should give
-- Test the (StakeholderServiceImpl) Service implementation: validate correct data and exception handling
-- Test the (StakeholderRestController) Rest Controller: validate correct data (preferably DTOs) and Http status (error handling for frontend developers)
+- Test the (StakeholderRestControllerMockServiceTest) Rest Controller: Mock the service.
+- Test the (StakeholderServiceImpl) Service implementation: Validate correct data and exception handling.
+- Test the (StakeholderRestController) Rest Controller: Test the service and rest controller in conjunction with real uri calls.
 
-## Testing the Service Interface
+## Testing the Rest Controller by Mocking the Service
 
 StakeholderService.java
 
 ```
-public interface StakeholderRestService {
+public interface StakeholderService {
     public Stakeholder getStakeholderById(String id);
     public Stakeholder insertStakeholder(Stakeholder stakeholderDto);
 }
 ```
 
-StakeholderServiceTest.java
+StakeholderRestControllerMockServiceTest.java
 
 ```
 @WebMvcTest(StakeholderRestController.class)
-public class StakeholderRestServiceTest {
+public class StakeholderRestControllerMockServiceTest {
     @Autowired
     private MockMvc mvc;
 
@@ -72,7 +72,7 @@ StakeholderServiceImpl.java
 
 ```
 @Service
-public class StakeholderRestServiceImpl implements StakeholderRestService {
+public class StakeholderServiceImpl implements StakeholderRestService {
     @Autowired
     private StakeholderRepository stakeholderRepository;
 
@@ -92,7 +92,7 @@ StakeholderServiceImplTest.java
 
 ```
 @SpringBootTest
-public class StakeholderRestServiceImplTest {
+public class StakeholderServiceImplTest {
     @TestConfiguration
     private static class StakeholderRestServiceImplTestContextConfiguration {
         @Bean
@@ -133,7 +133,7 @@ public class StakeholderRestServiceImplTest {
 }
 ```
 
-## Testing the Rest Controller
+## Testing the Rest Controller and the Service
 
 StakeholderRestController.java
 
