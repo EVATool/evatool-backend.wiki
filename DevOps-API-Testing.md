@@ -168,7 +168,7 @@ public class StakeholderRestController {
 StakeholderRestControllerTest.java
 
 ```
-@SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
+@SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.DEFINED_PORT)
 public class StakeholderRestControllerTest {
     @Autowired
     private TestRestTemplate testRestTemplate;
