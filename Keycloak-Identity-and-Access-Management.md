@@ -2,6 +2,8 @@
 
 You can find [here](https://medium.com/devops-dudes/securing-spring-boot-rest-apis-with-keycloak-1d760b2004e) a step by step guide to configure Keycloak.
 
+For simplification, you can use the [import file](assets/realm-export-evatool.json) to import the most important roles and clients into the Keycloak server.
+The import file contains the user and admin roles.
 
 
 # Steps to bind Keycloak to the Spring application.
@@ -145,6 +147,8 @@ public class ExampleController {
 
 }
 ```
+You can find the source code in the [evatool-poc repository](https://github.com/EVATool/evatool-poc/tree/main/keycloakspring).
+
 
 # Access API
 To access specific methods of the API, the user must first request an access token. For this, the user needs the username and the personal password.
