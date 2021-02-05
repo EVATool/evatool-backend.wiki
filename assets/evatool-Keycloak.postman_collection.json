@@ -1,0 +1,228 @@
+{
+	"info": {
+		"_postman_id": "6e41c2e6-55d6-47ef-958a-a490e300449c",
+		"name": "evatool-Keycloak",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "GetToken Keycloak",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "grant_type",
+							"value": "password",
+							"type": "text"
+						},
+						{
+							"key": "client_id",
+							"value": "springboot-microservice",
+							"type": "text"
+						},
+						{
+							"key": "client_secret",
+							"value": "d07988c3-e7df-4e99-998b-10116a85e1c0",
+							"type": "text"
+						},
+						{
+							"key": "username",
+							"value": "employee2",
+							"type": "text"
+						},
+						{
+							"key": "password",
+							"value": "qwer123",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:8080/auth/realms/evatool/protocol/openid-connect/token",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"auth",
+						"realms",
+						"evatool",
+						"protocol",
+						"openid-connect",
+						"token"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Refresh Access",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "grant_type",
+							"value": "refresh_token",
+							"type": "text"
+						},
+						{
+							"key": "client_id",
+							"value": "springboot-microservice",
+							"type": "text"
+						},
+						{
+							"key": "client_secret",
+							"value": "d07988c3-e7df-4e99-998b-10116a85e1c0",
+							"type": "text"
+						},
+						{
+							"key": "refresh_token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICJjNWI1YmE4ZS0yMjg1LTQwYTAtYjY3Yy1hNzEzMjhlNTMzYjQifQ.eyJleHAiOjE2MTI1MjczNjMsImlhdCI6MTYxMjUyNTU2MywianRpIjoiMDY5YzhkMDMtNmJmYi00NTIyLTgwZDktNGE0MTc0ZTk0MTU2IiwiaXNzIjoiaHR0cDovL2xvY2FsaG9zdDo4MDgwL2F1dGgvcmVhbG1zL0RlbW8tUmVhbG0iLCJhdWQiOiJodHRwOi8vbG9jYWxob3N0OjgwODAvYXV0aC9yZWFsbXMvRGVtby1SZWFsbSIsInN1YiI6IjdiMDBlMWM3LWIxZWItNGZlMC04NjdhLTYwMGNmMDlmZjMwYyIsInR5cCI6IlJlZnJlc2giLCJhenAiOiJzcHJpbmdib290LW1pY3Jvc2VydmljZSIsInNlc3Npb25fc3RhdGUiOiI0YWNmZjkwYy05MWYzLTQ5YTEtODM2MS04ODgyZTc2ZTIwOGYiLCJzY29wZSI6InByb2ZpbGUgZW1haWwifQ.gEk3VaQBS9ri147TWDtz7CjycrhIKy0EmB8SKhnLjeM",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:8080/auth/realms/evatool/protocol/openid-connect/token",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"auth",
+						"realms",
+						"evatool",
+						"protocol",
+						"openid-connect",
+						"token"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "User",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICI5anlrWDU1NWs3ZmlsbnRUOFc3QktmMUdoTHhROUZXcTZtM2FIRTBIWkxrIn0.eyJleHAiOjE2MTI0NjQ0NTAsImlhdCI6MTYxMjQ2NDE1MCwianRpIjoiNjFhNTc3NjItMWM3Zi00N2YzLWFhNjMtZjdmYjNiYzdkNWVlIiwiaXNzIjoiaHR0cDovL2xvY2FsaG9zdDo4MDgwL2F1dGgvcmVhbG1zL0RlbW8tUmVhbG0iLCJhdWQiOiJhY2NvdW50Iiwic3ViIjoiN2IwMGUxYzctYjFlYi00ZmUwLTg2N2EtNjAwY2YwOWZmMzBjIiwidHlwIjoiQmVhcmVyIiwiYXpwIjoic3ByaW5nYm9vdC1taWNyb3NlcnZpY2UiLCJzZXNzaW9uX3N0YXRlIjoiZmZiYzdlZGEtZmQ4Zi00YzZlLTk3MGUtYzgzMDZlZGRjMzhhIiwiYWNyIjoiMSIsInJlYWxtX2FjY2VzcyI6eyJyb2xlcyI6WyJvZmZsaW5lX2FjY2VzcyIsInVtYV9hdXRob3JpemF0aW9uIiwiYXBwLXVzZXIiXX0sInJlc291cmNlX2FjY2VzcyI6eyJzcHJpbmdib290LW1pY3Jvc2VydmljZSI6eyJyb2xlcyI6WyJ1c2VyIl19LCJhY2NvdW50Ijp7InJvbGVzIjpbIm1hbmFnZS1hY2NvdW50IiwibWFuYWdlLWFjY291bnQtbGlua3MiLCJ2aWV3LXByb2ZpbGUiXX19LCJzY29wZSI6InByb2ZpbGUgZW1haWwiLCJlbWFpbF92ZXJpZmllZCI6dHJ1ZSwicHJlZmVycmVkX3VzZXJuYW1lIjoiZW1wbG95ZWUxIn0.eoT8MRdWvkjtR7dIy7L4QIsdxjGIjoPfX7HXu6OTi00LveafW4gj-9NfOFsQRetto2pJdxVt2biiZ5OLQsCvSHHILayTZN2iW5hl2T_xktfWC_O_k23085QL7Z_2dYamBss3GKi_ChR6AHXVzrKBEnyf1esgbkAKz5uamQFnHK4VX1TN4fLTOSlWBqx1n62d8UvLLiQM2Z9YdfZ5-4wNOYlxOFlWow1gSvsN8F6w5SvrcZ0FQ8LWFwUAEtFh4AGIDHuxMMc4KJdeWusgkyYDfoYztTOtsN13tCqUGQEHJJD3WdhR07rYCSzgOxHmIrYhX2-WWF3V4qczLpD6vwUdYw",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8000/user",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"user"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Guest",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICI5anlrWDU1NWs3ZmlsbnRUOFc3QktmMUdoTHhROUZXcTZtM2FIRTBIWkxrIn0.eyJleHAiOjE2MTI0NjI0OTcsImlhdCI6MTYxMjQ2MjE5NywianRpIjoiYWMyM2RjNWYtOGNkNy00YWUzLTkxYTMtZTU1ZTIzNDE5YWNlIiwiaXNzIjoiaHR0cDovL2xvY2FsaG9zdDo4MDgwL2F1dGgvcmVhbG1zL0RlbW8tUmVhbG0iLCJhdWQiOiJhY2NvdW50Iiwic3ViIjoiN2IwMGUxYzctYjFlYi00ZmUwLTg2N2EtNjAwY2YwOWZmMzBjIiwidHlwIjoiQmVhcmVyIiwiYXpwIjoic3ByaW5nYm9vdC1taWNyb3NlcnZpY2UiLCJzZXNzaW9uX3N0YXRlIjoiYjI2NDdkNGQtYWI5My00NTU0LWJhNmYtZTVlZDUzMWM1NDllIiwiYWNyIjoiMSIsInJlYWxtX2FjY2VzcyI6eyJyb2xlcyI6WyJvZmZsaW5lX2FjY2VzcyIsInVtYV9hdXRob3JpemF0aW9uIiwiYXBwLXVzZXIiXX0sInJlc291cmNlX2FjY2VzcyI6eyJzcHJpbmdib290LW1pY3Jvc2VydmljZSI6eyJyb2xlcyI6WyJ1c2VyIl19LCJhY2NvdW50Ijp7InJvbGVzIjpbIm1hbmFnZS1hY2NvdW50IiwibWFuYWdlLWFjY291bnQtbGlua3MiLCJ2aWV3LXByb2ZpbGUiXX19LCJzY29wZSI6InByb2ZpbGUgZW1haWwiLCJlbWFpbF92ZXJpZmllZCI6dHJ1ZSwicHJlZmVycmVkX3VzZXJuYW1lIjoiZW1wbG95ZWUxIn0.VyOIaSOM2C7AUThCiiHKd61w1RN6YpeDx-gTIv8f1B-OHhUPcM3RQW2i0aQjYDC2zLQ3KmIGeEQ6YdWbOw_JdmowxW2ZkFll3e01C07mL61_hjtoWNKTjQOv1IQkn2Nziq9p5_dBh--G1Sk2xbW5lVu8uUWrbWfxAMnRJKDcWrqb5yiNUJQSyoo2NSnN5uTl0EGXCPUmMDQJwVMTJ3mhe_dL9oXX8-rPew6UeuQUPDP1mrZBfiFEMK8F7ZTqqIpHg-TCjlc0VjmuM1q3CBSy-XHY_NW0Y4KmfCXRyhuz-K2vPzXASjsmma8LgL51oBubDRWpO7rvHoDpH3kLq83ibQ",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8000/guest",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"guest"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "All-User",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICI5anlrWDU1NWs3ZmlsbnRUOFc3QktmMUdoTHhROUZXcTZtM2FIRTBIWkxrIn0.eyJleHAiOjE2MTI0NjI0OTcsImlhdCI6MTYxMjQ2MjE5NywianRpIjoiYWMyM2RjNWYtOGNkNy00YWUzLTkxYTMtZTU1ZTIzNDE5YWNlIiwiaXNzIjoiaHR0cDovL2xvY2FsaG9zdDo4MDgwL2F1dGgvcmVhbG1zL0RlbW8tUmVhbG0iLCJhdWQiOiJhY2NvdW50Iiwic3ViIjoiN2IwMGUxYzctYjFlYi00ZmUwLTg2N2EtNjAwY2YwOWZmMzBjIiwidHlwIjoiQmVhcmVyIiwiYXpwIjoic3ByaW5nYm9vdC1taWNyb3NlcnZpY2UiLCJzZXNzaW9uX3N0YXRlIjoiYjI2NDdkNGQtYWI5My00NTU0LWJhNmYtZTVlZDUzMWM1NDllIiwiYWNyIjoiMSIsInJlYWxtX2FjY2VzcyI6eyJyb2xlcyI6WyJvZmZsaW5lX2FjY2VzcyIsInVtYV9hdXRob3JpemF0aW9uIiwiYXBwLXVzZXIiXX0sInJlc291cmNlX2FjY2VzcyI6eyJzcHJpbmdib290LW1pY3Jvc2VydmljZSI6eyJyb2xlcyI6WyJ1c2VyIl19LCJhY2NvdW50Ijp7InJvbGVzIjpbIm1hbmFnZS1hY2NvdW50IiwibWFuYWdlLWFjY291bnQtbGlua3MiLCJ2aWV3LXByb2ZpbGUiXX19LCJzY29wZSI6InByb2ZpbGUgZW1haWwiLCJlbWFpbF92ZXJpZmllZCI6dHJ1ZSwicHJlZmVycmVkX3VzZXJuYW1lIjoiZW1wbG95ZWUxIn0.VyOIaSOM2C7AUThCiiHKd61w1RN6YpeDx-gTIv8f1B-OHhUPcM3RQW2i0aQjYDC2zLQ3KmIGeEQ6YdWbOw_JdmowxW2ZkFll3e01C07mL61_hjtoWNKTjQOv1IQkn2Nziq9p5_dBh--G1Sk2xbW5lVu8uUWrbWfxAMnRJKDcWrqb5yiNUJQSyoo2NSnN5uTl0EGXCPUmMDQJwVMTJ3mhe_dL9oXX8-rPew6UeuQUPDP1mrZBfiFEMK8F7ZTqqIpHg-TCjlc0VjmuM1q3CBSy-XHY_NW0Y4KmfCXRyhuz-K2vPzXASjsmma8LgL51oBubDRWpO7rvHoDpH3kLq83ibQ",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8000/all-user",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"all-user"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Admin",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICI5anlrWDU1NWs3ZmlsbnRUOFc3QktmMUdoTHhROUZXcTZtM2FIRTBIWkxrIn0.eyJleHAiOjE2MTI0NjI0OTcsImlhdCI6MTYxMjQ2MjE5NywianRpIjoiYWMyM2RjNWYtOGNkNy00YWUzLTkxYTMtZTU1ZTIzNDE5YWNlIiwiaXNzIjoiaHR0cDovL2xvY2FsaG9zdDo4MDgwL2F1dGgvcmVhbG1zL0RlbW8tUmVhbG0iLCJhdWQiOiJhY2NvdW50Iiwic3ViIjoiN2IwMGUxYzctYjFlYi00ZmUwLTg2N2EtNjAwY2YwOWZmMzBjIiwidHlwIjoiQmVhcmVyIiwiYXpwIjoic3ByaW5nYm9vdC1taWNyb3NlcnZpY2UiLCJzZXNzaW9uX3N0YXRlIjoiYjI2NDdkNGQtYWI5My00NTU0LWJhNmYtZTVlZDUzMWM1NDllIiwiYWNyIjoiMSIsInJlYWxtX2FjY2VzcyI6eyJyb2xlcyI6WyJvZmZsaW5lX2FjY2VzcyIsInVtYV9hdXRob3JpemF0aW9uIiwiYXBwLXVzZXIiXX0sInJlc291cmNlX2FjY2VzcyI6eyJzcHJpbmdib290LW1pY3Jvc2VydmljZSI6eyJyb2xlcyI6WyJ1c2VyIl19LCJhY2NvdW50Ijp7InJvbGVzIjpbIm1hbmFnZS1hY2NvdW50IiwibWFuYWdlLWFjY291bnQtbGlua3MiLCJ2aWV3LXByb2ZpbGUiXX19LCJzY29wZSI6InByb2ZpbGUgZW1haWwiLCJlbWFpbF92ZXJpZmllZCI6dHJ1ZSwicHJlZmVycmVkX3VzZXJuYW1lIjoiZW1wbG95ZWUxIn0.VyOIaSOM2C7AUThCiiHKd61w1RN6YpeDx-gTIv8f1B-OHhUPcM3RQW2i0aQjYDC2zLQ3KmIGeEQ6YdWbOw_JdmowxW2ZkFll3e01C07mL61_hjtoWNKTjQOv1IQkn2Nziq9p5_dBh--G1Sk2xbW5lVu8uUWrbWfxAMnRJKDcWrqb5yiNUJQSyoo2NSnN5uTl0EGXCPUmMDQJwVMTJ3mhe_dL9oXX8-rPew6UeuQUPDP1mrZBfiFEMK8F7ZTqqIpHg-TCjlc0VjmuM1q3CBSy-XHY_NW0Y4KmfCXRyhuz-K2vPzXASjsmma8LgL51oBubDRWpO7rvHoDpH3kLq83ibQ",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8000/admin",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"admin"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
