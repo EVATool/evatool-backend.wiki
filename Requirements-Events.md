@@ -1,4 +1,4 @@
 #Events for the Domain Requirements
 
-The Domain Requirements offer several Events.
+The Domain Requirements offers several Events.
 
