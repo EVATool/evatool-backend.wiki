@@ -10,38 +10,22 @@ The structure looks like these (for domain requirements):
 
 evatool-backend
 
-> > impact
+> analysis
 
-> > requirements
+> evatoolapp (module with Main-Class and dependencies to other domain modules)
 
-> > > src
+> impact
 
-> > > > main
+> requirements
 
-> > > > > ...
-
-> > > > test
-
-> > > pom.xml
-
-> > variants
-
-> > analysis
-
-> > src
-
-> > HELP.md
-
-> > mvnw
-
-> > mvnw.cmd
-
-> > pom.xml
+> variants
 
 pom.xml (root)
 
 .gitignore
 
-> LICENSE
+LICENSE
 
-> README.md
+README.md
+
+...
