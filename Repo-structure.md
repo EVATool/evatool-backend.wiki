@@ -6,7 +6,7 @@ There will be a main project with a parent pom and root src-folder. This folder 
 
 Every subdomain have a folder next to the src-folder. This folder are capsuled projects with there own pom. The folder contains all classes which the subdomain owns and have change rigths.
 
-The structure looks like these (for domain requirements):
+The structure looks like these:
 
 evatool-backend
 
