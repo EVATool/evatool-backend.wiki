@@ -10,8 +10,6 @@ The structure looks like these (for domain requirements):
 
 evatool-backend
 
-> EVATool
-
 > > impact
 
 > > requirements
@@ -40,7 +38,9 @@ evatool-backend
 
 > > pom.xml
 
-> .gitignore
+pom.xml (root)
+
+.gitignore
 
 > LICENSE
 
