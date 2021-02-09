@@ -12,7 +12,7 @@ The DTO includes the following informations:
     * UUID
     * Text
 * Impacts(Map<UUID,String>; String= Impacttitel, UUID= UUID von Impact)
-    * Punkte für jedes Impact (Map<UUID, Integer>; UUID von Impact, Integer = Punkte für das Impact)
+    * Points for Impact (Map<UUID, Integer>; UUID of Impact, Integer = Point for Impact)
 
 The Eventnames are:
 * requirements/created - for a new requirements
