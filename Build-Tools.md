@@ -3,7 +3,7 @@ Build tools like ant, maven and gradle are used to help in build automation. Bui
 variety of tasks like compiling source code, converting into binary code, managing dependencies, running automated tests 
 and deploy to production systems. 
 
-The [Build-Tool](https://evatool.github.io/fae-architecture-log/decisions/sig-devops-source-code-quality.html)-decision mainly focus on the build-tools "maven" and "gradle", which leads to the following
+The [Build-Tool](https://evatool.github.io/fae-architecture-log/decisions/sig-devops-buildtools.html)-decision mainly focus on the build-tools "maven" and "gradle", which leads to the following
 documentation.
 
 |                        | Maven                                                                                 | Gradle                                                                                                                                                                                                                                                                                                                     |
