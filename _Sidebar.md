@@ -20,6 +20,7 @@
         * [Tools and Rulessets for Source Code Quality](./Tools-and-Rulessets-for-Source-Code-Quality)
 * Subdomains
     * [Analysis](./Analysis)
+      * [Events](./analysis-Events)
     * [Impact](./Impact)
     * [Requirement](./DomainModelRequirements)
       * [Events](./Requirements-Events)
