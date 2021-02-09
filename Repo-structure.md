@@ -6,42 +6,26 @@ There will be a main project with a parent pom and root src-folder. This folder 
 
 Every subdomain have a folder next to the src-folder. This folder are capsuled projects with there own pom. The folder contains all classes which the subdomain owns and have change rigths.
 
-The structure looks like these (for domain requirements):
+The structure looks like these:
 
 evatool-backend
 
-> EVATool
+> analysis
 
-> > impact
+> evatoolapp (module with Main-Class and dependencies to other domain modules)
 
-> > requirements
+> impact
 
-> > > src
+> requirements
 
-> > > > main
+> variants
 
-> > > > > ...
+pom.xml (root)
 
-> > > > test
+.gitignore
 
-> > > pom.xml
+LICENSE
 
-> > variants
+README.md
 
-> > analysis
-
-> > src
-
-> > HELP.md
-
-> > mvnw
-
-> > mvnw.cmd
-
-> > pom.xml
-
-> .gitignore
-
-> LICENSE
-
-> README.md
+...
