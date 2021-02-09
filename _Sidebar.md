@@ -18,7 +18,7 @@
         * [API Testing](./DevOps-API-Testing)
         * [Repo structure](./Repo-structure)
         * [Tools and Rulessets for Source Code Quality](./Tools-and-Rulessets-for-Source-Code-Quality)
-        * [VM vs. Docker](./VM_vs_Docker_PoC)
+        * [VM vs. Docker](./VM-vs-Docker-PoC)
         * [Debugging](./Debugging)
 * Subdomains
     * [Analysis](./Analysis)
