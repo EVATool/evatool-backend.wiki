@@ -39,7 +39,7 @@ The following picture shows a deliberately poorly developed example source-code,
 quality-tools. The generated results shall be decisive for the final [decision](https://github.com/EVATool/fae-architecture-log/blob/main/_decisions/sig-devops-source-code-quality.md) 
 of the code-quality. Already marked sections were recognized by Intellij itself, here no quality-tool was applied yet.
 
-![Code example](assets/code_without_any_code_quality_tool.png)
+![Code example](assets/code_without_any_code_quality_tool.PNG)
 
 ### Tool - FindBugs (QA-plugin by Intellij)
 FindBugs can be downloaded and installed as an IDE plugin (part of the **QA** plugin by Intellij). After installation the 
@@ -49,7 +49,7 @@ of bugs in the code. "Styleistic" errors are not considered here.
 The following picture shows a sample run of the FindBugs plugin. Surprisingly, FindBugs does not detect any bugs in the 
 sample code provided for it.
 
-![FindBugs results](assets/FindBugs_no_results.png)
+![FindBugs results](assets/FindBugs_no_results.PNG)
 
 Even the most obvious section of code is not considered as a bug:
 
