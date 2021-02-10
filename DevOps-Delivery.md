@@ -3,7 +3,7 @@
 ## Procedure
 
 TODO:
-Explain how things are exected in general...
+Explain how things are executed in general...
 
 ## GitHub Setup
 
@@ -14,6 +14,8 @@ Show what must be done in GitHub (secrets)
 
 TODO:
 Show what the server must provide/have installed
+
+- Generate SSH Private key without passphrase
 
 ## GitHub Actions
 
