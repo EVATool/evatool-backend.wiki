@@ -21,8 +21,8 @@ We send this object and provide the following attributes:
 We send this object and provide the following attributes:
 - String id (UUID)
 - String name
-- Integer Priority
-- StakeholderLevel (EnumType.STRING) StakeholderLevel
+- Integer priority
+- StakeholderLevel (EnumType.STRING) stakeholderLevel
 
 **Eventnames**  
 - Stakeholder/created - for a created stakeholder
