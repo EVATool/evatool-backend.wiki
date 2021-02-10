@@ -23,10 +23,10 @@
         * [Debugging](./Debugging)
 * Subdomains
     * [Analysis](./Analysis)
-      * [Events](./analysis-Events)
+      * [Event-Specification](./Analysis-Events)
     * [Impact](./Impact)
-      * [API-Specification](./impact-api-spec)
-      * [Event-Specification](./impact-event-spec)
+      * [API-Specification](./Impact-API-Spec)
+      * [Event-Specification](./Impact-Event-Spec)
     * [Requirement](./DomainModelRequirements)
       * [Events](./Requirements-Events)
       * [API-specification](./Requirements-API-specification)
