@@ -13,7 +13,7 @@ Three entities:
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | *Impact* | /api/impact/impact/{id} | /api/impact/impacts | /api/impact/impact | /api/impact/impact/{id} | /api/impact/impact/{id} |
 | *Dimension* | /api/impact/dimension/{id} | /api/impact/dimensions | /api/impact/dimension | /api/impact/dimension/{id} | /api/impact/dimension/{id} |
-| *Stakeholder* | /api/impact/stakeholders | - | - | - | - |
+| *Stakeholder* | - | /api/impact/stakeholders | - | - | - |
 
 ## DTO
 
