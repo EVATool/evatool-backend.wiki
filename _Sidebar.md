@@ -23,7 +23,7 @@
         * [Debugging](./Debugging)
 * Subdomains
     * [Analysis](./Analysis)
-      * [Event-Specification](./analysis-Events)
+      * [Event-Specification](./Analysis Event Specification)
     * [Impact](./Impact)
       * [API-Specification](./impact-api-spec)
       * [Event-Specification](./impact-event-spec)
