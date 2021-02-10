@@ -1,6 +1,6 @@
 # Analysis Event Specification
 
-Regarding the analysis creation, the Analysis domain takes care of the following entities:
+Regarding the analysis creation, the analysis domain takes care of the following entities:
 - Analysis
 - Stakeholder
 
