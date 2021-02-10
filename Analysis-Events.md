@@ -1,1 +1,31 @@
-tbd
+# Analysis Event Specification
+
+Regarding the analysis creation, the Analysis domain takes care of the following entities:
+- Analysis
+- Stakeholder
+
+## Analysis
+
+We send this object and provide the following attributes:
+- String id (UUID)
+- String name
+- String description
+
+**Eventnames**
+- Analysis/created - for a created analysis
+- Analysis/updated - for a updated analysis
+- Analysis/deleted - for a deleted analysis
+
+## Stakeholder
+
+We send this object and provide the following attributes:
+- String id (UUID)
+- String name
+- Integer Priority
+- StakeholderLevel (EnumType.STRING) StakeholderLevel
+
+**Eventnames**  
+- Stakeholder/created - for a created stakeholder
+- Stakeholder/updated - for a updated stakeholder
+- Stakeholder/deleted - for a deleted stakeholder
+
