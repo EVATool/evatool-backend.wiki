@@ -24,6 +24,8 @@
     * [Analysis](./Analysis)
       * [Events](./analysis-Events)
     * [Impact](./Impact)
+      * [API-Specification](./impact_api_spec)
+      * [Event-Specification](./impact_event_spec)
     * [Requirement](./DomainModelRequirements)
       * [Events](./Requirements-Events)
       * [API-specification](./Requirements-API-specification)
