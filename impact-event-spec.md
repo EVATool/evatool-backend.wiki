@@ -27,8 +27,6 @@ Attributes:
 
 ## Stakeholder
 
-We receive this object
-
-Attributes:
+We receive this object and require the following attributes:
 - String id (UUID)
 - String name
