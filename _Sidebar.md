@@ -11,6 +11,7 @@
         * [Domain Storytelling Guidelines](./Domain-Storytelling-Guidelines)
         * [Communication Pattern](./Communication-Pattern)
     * [DevOps](./DevOps)
+        * [Delivery](./DevOps-Delivery)
         * [Testing Automation with GitHub Actions](./DevOps-Testing-Automation-with-GitHub-Actions)
         * [Hosting](./Hosting)
         * [Build-Tools](./Build-Tools)
