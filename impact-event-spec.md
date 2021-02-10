@@ -10,7 +10,7 @@
 
 ## Impact Json
 
-Attributes:
+We send this object and provide the following attributes:
 - String id (UUID)
 - String stakeholderId (UUID)
 - String dimensionId (UUID)
@@ -19,7 +19,7 @@ Attributes:
 
 ## Dimension Json
 
-Attributes:
+We send this object and provide the following attributes:
 - String id (UUID)
 - String name
 - String type
