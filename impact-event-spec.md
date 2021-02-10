@@ -7,3 +7,28 @@
 | Impact | Impact Team | Publish | Publish | Publish |
 | Dimension | Impact Team | Publish | Publish | Publish |
 | Stakeholder | Other Team | Listen | Listen | Listen |
+
+## Impact Json
+
+Attributes:
+- String id (UUID)
+- String stakeholderId (UUID)
+- String dimensionId (UUID)
+- double value
+- String description
+
+## Dimension Json
+
+Attributes:
+- String id (UUID)
+- String name
+- String type
+- String description
+
+## Stakeholder
+
+We receive this object
+
+Attributes:
+- String id (UUID)
+- String name

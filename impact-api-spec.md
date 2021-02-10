@@ -23,8 +23,14 @@ Three entities:
 
 ### Dimension DTO
 
+Attributes:
+- String id (UUID)
+- String name
+- String type
+- String description
 
+### Stakeholder DTO
 
-## Stakeholder DTO
-
-
+Attributes:
+- String id (UUID)
+- String name
