@@ -75,7 +75,7 @@ PUT:[Server URL]:[Server PORT]/api/impact/impacts
 * Response: *Impact-DTO*
 
 
-###Update a dimension
+### Update a dimension
 ```  
 PUT:[Server URL]:[Server PORT]/api/impact/dimensions
 ```
@@ -85,7 +85,7 @@ PUT:[Server URL]:[Server PORT]/api/impact/dimensions
 
 ## DELETE
 
-###Delete impact by ID
+### Delete impact by ID
 ```  
 DELETE:[Server URL]:[Server PORT]/api/impact/impacts/{id}
 ```
@@ -93,13 +93,14 @@ DELETE:[Server URL]:[Server PORT]/api/impact/impacts/{id}
 * Response: *empty*
 
 
-###Delete dimension by ID
+### Delete dimension by ID
 ```  
 DELETE:[Server URL]:[Server PORT]/api/impact/dimensions/{id}
 ```
 * Request: *String id*
 * Response: *empty*
 
+---
 
 ## DTO
 
