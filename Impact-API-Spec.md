@@ -19,7 +19,12 @@ Three entities:
 
 ### Impact DTO
 
-
+Attributes:
+- String id (UUID)
+- StakeholderDto stakeholder // (is nested DTO in someway bad?)
+- DimensionDto dimension
+- double value
+- String description
 
 ### Dimension DTO
 
