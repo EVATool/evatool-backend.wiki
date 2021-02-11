@@ -1,15 +1,13 @@
 # Impact API Specification
 
-## Rest API
-
-### URI scheme
+## URI scheme
 ```
 [HTTP Method] : [Server URL] : [Server PORT] / api / [DOMAIN] / [...]
 ```
----
-### GET
 
-**Read all impacts**
+## GET
+
+### Read all impacts
 ```  
 GET:[Server URL]:[Server PORT]/api/impact/impacts
 ```
@@ -17,7 +15,7 @@ GET:[Server URL]:[Server PORT]/api/impact/impacts
 * Response: *list of Impact-DTO's*
 
 
-**Read impact by ID**
+### Read impact by ID
 ```  
 GET:[Server URL]:[Server PORT]/api/impact/impacts/{id}
 ```
@@ -25,7 +23,7 @@ GET:[Server URL]:[Server PORT]/api/impact/impacts/{id}
 * Response: *Impact-DTO*
 
 
-**Read all dimensions**
+### Read all dimensions
 ```  
 GET:[Server URL]:[Server PORT]/api/impact/dimensions
 ```
@@ -33,7 +31,7 @@ GET:[Server URL]:[Server PORT]/api/impact/dimensions
 * Response: *list of Dimension-DTO's*
 
 
-**Read dimension by ID**
+### Read dimension by ID
 ```  
 GET:[Server URL]:[Server PORT]/api/impact/dimensions/{id}
 ```
@@ -41,17 +39,17 @@ GET:[Server URL]:[Server PORT]/api/impact/dimensions/{id}
 * Response: *Dimension-DTO*
 
 
-**Read all stakeholders**
+### Read all stakeholders
 ```  
 GET:[Server URL]:[Server PORT]/api/impact/stakeholders
 ```
 * Request: *empty*
 * Response: *list of Stakeholder-DTO's*
 
----
-### POST
 
-**Create a new impact**
+## POST
+
+### Create a new impact
 ```  
 POST:[Server URL]:[Server PORT]/api/impact/impacts
 ```
@@ -59,17 +57,17 @@ POST:[Server URL]:[Server PORT]/api/impact/impacts
 * Response: *Impact-DTO*
 
 
-**Create a new dimension**
+### Create a new dimension
 ```  
 POST:[Server URL]:[Server PORT]/api/impact/dimensions
 ```
 * Request: *Dimension-DTO*
 * Response: *Dimension-DTO*
 
----
-### PUT
 
-**Update an impact** (? - create)
+## PUT
+
+### Update* an impact (? - create)
 ```  
 PUT:[Server URL]:[Server PORT]/api/impact/impacts
 ```
@@ -77,17 +75,17 @@ PUT:[Server URL]:[Server PORT]/api/impact/impacts
 * Response: *Impact-DTO*
 
 
-**Update a dimension**
+###Update a dimension
 ```  
 PUT:[Server URL]:[Server PORT]/api/impact/dimensions
 ```
 * Request: *Dimension-DTO*
 * Response: *Dimension-DTO*
 
----
-### DELETE
 
-**Delete impact by ID**
+## DELETE
+
+###Delete impact by ID
 ```  
 DELETE:[Server URL]:[Server PORT]/api/impact/impacts/{id}
 ```
@@ -95,20 +93,18 @@ DELETE:[Server URL]:[Server PORT]/api/impact/impacts/{id}
 * Response: *empty*
 
 
-**Delete dimension by ID**
+###Delete dimension by ID
 ```  
 DELETE:[Server URL]:[Server PORT]/api/impact/dimensions/{id}
 ```
 * Request: *String id*
 * Response: *empty*
 
----
 
 ## DTO
 
 ### Impact-DTO
 
-Attributes:
 - String id (UUID)
 - StakeholderDto stakeholder // (is nested DTO in someway bad?)
 - DimensionDto dimension
@@ -117,7 +113,6 @@ Attributes:
 
 ### Dimension-DTO
 
-Attributes:
 - String id (UUID)
 - String name
 - String type
@@ -125,7 +120,6 @@ Attributes:
 
 ### Stakeholder-DTO
 
-Attributes:
 - String id (UUID)
 - String name
 
