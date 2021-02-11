@@ -5,8 +5,8 @@ The event specification for the subdomain ["Variant"](./Variants.md) and the ["A
 The events correspond the C(R)UD operations.  
 
 * variant/created - A new Variant was created
-* variant/updated - A exsisting Variant was updated
-* variant/deleted - A exsisting Variant was deleted
+* variant/updated - An exsisting Variant was updated
+* variant/deleted - An exsisting Variant was deleted
 
 Each of the Event has its own Event and EventPublisher Class. The Publisher class communicates with the Listener, where the entities should also be parsed into JSON objects.
 
