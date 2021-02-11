@@ -24,7 +24,7 @@
 * Subdomains
     * [Analysis](./Analysis)
       * [Event-Specification](./Analysis-Events)
-      * [API-Specification](./Analysis-API-specification)
+      * [API-Specification](./Analysis-API-Specification)
     * [Impact](./Impact)
       * [API-Specification](./Impact-API-Spec)
       * [Event-Specification](./Impact-Event-Spec)
