@@ -1,12 +1,5 @@
 # Impact API Specification
 
-## Entities
-
-Three entities:
-- Impact
-- Dimension
-- Stakeholder (owned by other Team)
-
 ## Rest API
 
 | Entity | Get | Get All | Create | Update | Delete |
