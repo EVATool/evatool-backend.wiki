@@ -31,4 +31,6 @@
       * [Events](./Requirements-Events)
       * [API-specification](./Requirements-API-specification)
     * [Variants](./Variants)
+      * [API-Specification](./Variant-API-specification)
+      * [Event-Specification](./Variants-Events-Specification)
 
