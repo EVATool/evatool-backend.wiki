@@ -9,6 +9,8 @@ To connect the application to the MySQL server the MySQL dependency is needed. T
 </dependency>
 ```
 
+Configure application.properties to connect to your database.
+An example for a MySQL 
 ### application.properties
 ```
 spring.jpa.hibernate.ddl-auto=none
