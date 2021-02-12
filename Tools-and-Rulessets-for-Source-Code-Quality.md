@@ -24,7 +24,7 @@ tools and the associated rulessets. Both variants are explained in more detail i
 Static code quality tools describe the code evaluation without having to execute it explicitly.
 
 The following picture shows a deliberately poorly developed example source-code, which is needed for the following
-quality-tools. Already marked sections were recognized by IntelliJ itself, here no quality-tool was applied yet.
+quality-tools. Already marked sections were recognized by IntelliJ itself, here no quality-tool were applied yet.
 
 ![Code example](assets/code_without_any_code_quality_tool.PNG)
 
