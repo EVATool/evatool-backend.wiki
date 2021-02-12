@@ -55,8 +55,7 @@ quality-tools. Already marked sections were recognized by IntelliJ itself, here 
 - Coverage - line coverage, condition coverage to determine if the code is being executed.
 
 ## Tool - SonarLint
-SonarLint is a local IDE plugin based on SonarQube, which measures the actual code-quality and sends it to the central
-database. The database can be SonarQube (own server) or SonarCloud (public database). SonarLint can be easily 
+SonarLint is a local IDE plugin based on SonarQube, which measures the actual code-quality. SonarLint should be used with a central database. The database can be SonarQube (own server) or SonarCloud (public database). SonarLint can be easily 
 downloaded and installed as a plugin from any common IDE. A manual execution is not necessary because the
 tool automatically searches for errors of any kind and displays them in the corresponding SonarLint Console.  
 The following picture shows the analysis with SonarLint.
