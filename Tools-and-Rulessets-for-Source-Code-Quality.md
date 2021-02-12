@@ -12,10 +12,10 @@ called and presented.
 
 - The overall code-quality process is more traceable. Users don't have to remember anything or make any notes. This whole
   process is done for the developer. The developer only sees the results in the end.
-- Automated code-quality has no problems with a larger amount of code and developers. Manual code-quality reaches its limits here.
+- Automated code-quality has no problems with a larger amount of code and developer.
 - Automation = consistency. No need to relearn, new people can be quickly introduced to the project.
 - Use of a general measurement of the code-quality. This provides a complete view of the overall project code quality.
-- Automated code-quality saves alot of time.
+- Automated code-quality saves a lot of time.
 
 ## Automatic static source-code-quality-tools and rulessets
 In the following, various automatic static-source-code-quality-tools are presented. A distinction is made between the actual
@@ -24,7 +24,7 @@ tools and the associated rulessets. Both variants are explained in more detail i
 Static code quality tools describe the code evaluation without having to execute it explicitly.
 
 The following picture shows a deliberately poorly developed example source-code, which is needed for the following
-quality-tools. Already marked sections were recognized by Intellij itself, here no quality-tool was applied yet.
+quality-tools. Already marked sections were recognized by IntelliJ itself, here no quality-tool was applied yet.
 
 ![Code example](assets/code_without_any_code_quality_tool.PNG)
 
@@ -54,28 +54,29 @@ quality-tools. Already marked sections were recognized by Intellij itself, here 
 - Duplications - number of duplicated lines of code.
 - Coverage - line coverage, condition coverage to determine if the code is being executed.
 
-### Tool - SonarLint
+## Tool - SonarLint
 SonarLint is a local IDE plugin based on SonarQube, which measures the actual code-quality and sends it to the central
-database. The database can be SonarQube (own server) or SonarCloud (public database). Like the previous tools, SonarLint
-can be easily downloaded and installed as a plugin from any common IDE. A manual execution is not necessary, because the
-tool automatically searches for errors of any kind and displays them in the corresponding SonarLint Console.
+database. The database can be SonarQube (own server) or SonarCloud (public database). SonarLint can be easily 
+downloaded and installed as a plugin from any common IDE. A manual execution is not necessary because the
+tool automatically searches for errors of any kind and displays them in the corresponding SonarLint Console.  
+The following picture shows the analysis with SonarLint.
 
 ![SonarLint](assets/Code_with_sonarLint.PNG)
 
-The automatic issue generation can be viewed in the SonarLint Console. What is striking here is the significantly more
-detailed execution of SonarLint:
+The automatic issue generation can be viewed in the SonarLint Console.
 
 ![SonarLint console](assets/code_with_sonarLint_details.PNG)
 
-### Cloud-based-tool - SonarCloud
-While SonarQube can mainly be implemented and configured on an own server (few advantages but very complex!), SonarCloud
+## Cloud-based-tool - SonarCloud
+While SonarQube can mainly be implemented and configured on an own server (few advantages but very complex), SonarCloud
 is based on the SaaS principle (Software as a Service). Here you have the possibility to publish your own project publicly
 on an open source platform to use the functions of SonarQube there. You don't have to worry about specific services or
 infrastructure problems, because this work is done for you.
 
 However, the free version of SonarCloud has the disadvantage that the user's own project is publicly visible. For a private
 project, a monthly fee must be paid. This fee depends on the number of lines of code. The following picture shows the SonarCloud
-Dashboard, where you can find an overall view of the project code-quality.
+Dashboard, where you can find an overall view of the project code-quality.  
+The dashboard also shows the changes that were made since the last analysis (yellow).
 
 ![SonarCloud Dashboard](assets/sonarcloud_dashboard.PNG)
 
