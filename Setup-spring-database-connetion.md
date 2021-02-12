@@ -7,10 +7,7 @@ To connect the application to the MySQL server the MySQL dependency is needed. T
     <groupId>mysql</groupId>
     <artifactId>mysql-connector-java</artifactId>
 </dependency>
-
 ```
-
-
 
 ### application.properties
 ```
