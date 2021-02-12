@@ -1,7 +1,6 @@
-
 To better understand how to set up Keycloak, an example of an abstract project is described on the [Keycloak Identity and Access Management](https://github.com/EVATool/evatool-backend/wiki/Keycloak-Identity-and-Access-Management) wiki page. 
 
-To make Keycloak accessible system-wide, it is created and configured in the root module (**evatoolapp**).
+To make Keycloak accessible system-wide (in multiple modules), classes and properties are created and configured in the root module (**evatoolapp**).
 
 # pom.xml
 In the root Pom.xml (evatool-backend/pom.xml) the dependencies should be added.
