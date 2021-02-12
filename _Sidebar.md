@@ -6,7 +6,7 @@
         * [JSON vs XML](./JsonXml)
         * [API Style](./ApiStyle)
         * [Keycloak Identity and Access Management](./Keycloak-Identity-and-Access-Management)
-        * [Swagger Docu]()
+        * [Swagger Docu](./Swagger-Docu)
     * [Eventing](./Eventing)
         * [Spring Eventing](./Spring-Eventing)
         * [Domain Storytelling Guidelines](./Domain-Storytelling-Guidelines)
