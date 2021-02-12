@@ -7,6 +7,7 @@
         * [API Style](./ApiStyle)
         * [Keycloak Identity and Access Management](./Keycloak-Identity-and-Access-Management)
         * [Swagger Docu](./Swagger-Docu)
+        * [Database table prefix convention](.//Database-table-prefix-convention)
     * [Eventing](./Eventing)
         * [Spring Eventing](./Spring-Eventing)
         * [Domain Storytelling Guidelines](./Domain-Storytelling-Guidelines)
@@ -23,7 +24,6 @@
         * [VM vs. Docker](./VM-vs-Docker-PoC)
         * [Debugging](./Debugging)
         * [Source and Test Structure](./source-and-test-structure)
-    * [Database](./Database)
 * Subdomains
     * [Analysis](./Analysis)
       * [Event-Specification](./Analysis-Events)
