@@ -5,6 +5,7 @@ The choice is to use Rest level 3, because of the possibility to refer resources
 a good option to refer other domains (e.g. a Requirement refers to the domain of stakeholders to give further information not given by the 
 called Api).
 
+An example of how to implement can be found in the PoC of [Rest Level 3](https://github.com/EVATool/evatool-poc/tree/main/RestLv3).
 
 
 Down the page a comparison between Rest and GraphQl is given. After that the differences between the rest levels are shown.
