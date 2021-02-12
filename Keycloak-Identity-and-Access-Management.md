@@ -126,6 +126,8 @@ public class KeycloakSecurityConfig extends KeycloakWebSecurityConfigurerAdapter
         return new KeycloakSpringBootConfigResolver();
     }
 }
+
+
 ```
 - configureGlobal: Registers the KeycloakAuthenticationProvider with the authentication manager.
 - sessionAuthenticationStrategy: Defines the session authentication strategy.
@@ -133,6 +135,9 @@ public class KeycloakSecurityConfig extends KeycloakWebSecurityConfigurerAdapter
 - EnableGlobalMethodSecurity: The jsr250Enabled property allows us to use the @RoleAllowed annotation. We’ll explore more about this annotation in the next section.
 
 Soruce: [Securing Spring Boot REST APIs with Keycloak](https://medium.com/devops-dudes/securing-spring-boot-rest-apis-with-keycloak-1d760b2004e)
+
+### How to handle Keycloak in development mode
+The easy way is to comment out the annotation **@EnableGlobalMethodSecurity(jsr250Enabled = true)** it is located in the class KeycloakSecurityConfig.java.
 
 ---
 ### ExampleController.java
