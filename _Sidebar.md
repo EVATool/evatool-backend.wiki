@@ -21,6 +21,7 @@
         * [Tools and Rulessets for Source Code Quality](./Tools-and-Rulessets-for-Source-Code-Quality)
         * [VM vs. Docker](./VM-vs-Docker-PoC)
         * [Debugging](./Debugging)
+        * [Source and Test Structure](./source-and-test-structure)
 * Subdomains
     * [Analysis](./Analysis)
       * [Event-Specification](./Analysis-Events)
