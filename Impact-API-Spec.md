@@ -1,15 +1,12 @@
 # Impact API Specification
 
-## URI scheme
-```
-[HTTP Method] : [Server URL] : [Server PORT] / api / [DOMAIN] / [...]
-```
+## REST API
 
 ## GET
 
 ### Read all impacts
 ```  
-GET:[Server URL]:[Server PORT]/api/impact/impacts
+GET:[Server URL]:[Server PORT]/impacts
 ```
 * Request: *empty*
 * Response: *list of Impact-DTO's*
@@ -17,7 +14,7 @@ GET:[Server URL]:[Server PORT]/api/impact/impacts
 
 ### Read impact by ID
 ```  
-GET:[Server URL]:[Server PORT]/api/impact/impacts/{id}
+GET:[Server URL]:[Server PORT]/impacts/{id}
 ```
 * Request: *String id*
 * Response: *Impact-DTO*
@@ -25,21 +22,28 @@ GET:[Server URL]:[Server PORT]/api/impact/impacts/{id}
 
 ### Read all dimensions
 ```  
-GET:[Server URL]:[Server PORT]/api/impact/dimensions
+GET:[Server URL]:[Server PORT]/dimensions
 ```
 * Request: *empty*
+* Response: *list of Dimension-DTO's*
+
+### Read dimensions by Type (Economic, Social) (to be implemented)
+```  
+GET:[Server URL]:[Server PORT]/dimensions?type=[type]
+```
+* Request: *String type* (String? int? enum-value?)
 * Response: *list of Dimension-DTO's*
 
 
 ### Read dimension by ID
 ```  
-GET:[Server URL]:[Server PORT]/api/impact/dimensions/{id}
+GET:[Server URL]:[Server PORT]/dimensions/{id}
 ```
 * Request: *String id*
 * Response: *Dimension-DTO*
 
 
-### Read all stakeholders
+### Read all stakeholders (OBSOLET)
 ```  
 GET:[Server URL]:[Server PORT]/api/impact/stakeholders
 ```
@@ -51,7 +55,7 @@ GET:[Server URL]:[Server PORT]/api/impact/stakeholders
 
 ### Create a new impact
 ```  
-POST:[Server URL]:[Server PORT]/api/impact/impacts
+POST:[Server URL]:[Server PORT]/impacts
 ```
 * Request: *Impact-DTO*
 * Response: *Impact-DTO*
@@ -59,7 +63,7 @@ POST:[Server URL]:[Server PORT]/api/impact/impacts
 
 ### Create a new dimension
 ```  
-POST:[Server URL]:[Server PORT]/api/impact/dimensions
+POST:[Server URL]:[Server PORT]/dimensions
 ```
 * Request: *Dimension-DTO*
 * Response: *Dimension-DTO*
@@ -69,15 +73,17 @@ POST:[Server URL]:[Server PORT]/api/impact/dimensions
 
 ### Update* an impact (? - create)
 ```  
-PUT:[Server URL]:[Server PORT]/api/impact/impacts
+PUT:[Server URL]:[Server PORT]/impacts
 ```
 * Request: *Impact-DTO*
 * Response: *Impact-DTO*
 
+// do we need? `/{id}`\
+// do we use HATEOAS (self) somehow?
 
 ### Update a dimension
 ```  
-PUT:[Server URL]:[Server PORT]/api/impact/dimensions
+PUT:[Server URL]:[Server PORT]/dimensions
 ```
 * Request: *Dimension-DTO*
 * Response: *Dimension-DTO*
@@ -87,7 +93,7 @@ PUT:[Server URL]:[Server PORT]/api/impact/dimensions
 
 ### Delete impact by ID
 ```  
-DELETE:[Server URL]:[Server PORT]/api/impact/impacts/{id}
+DELETE:[Server URL]:[Server PORT]/impacts/{id}
 ```
 * Request: *String id*
 * Response: *empty*
@@ -95,7 +101,7 @@ DELETE:[Server URL]:[Server PORT]/api/impact/impacts/{id}
 
 ### Delete dimension by ID
 ```  
-DELETE:[Server URL]:[Server PORT]/api/impact/dimensions/{id}
+DELETE:[Server URL]:[Server PORT]/dimensions/{id}
 ```
 * Request: *String id*
 * Response: *empty*
