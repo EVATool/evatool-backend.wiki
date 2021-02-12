@@ -7,7 +7,7 @@ Regarding the analysis creation, the analysis domain takes care of the following
 ## Analysis
 
 We send this object and provide the following attributes:
-- String id (UUID)
+- UUID id
 - String name
 - String description
 
@@ -19,7 +19,7 @@ We send this object and provide the following attributes:
 ## Stakeholder
 
 We send this object and provide the following attributes:
-- String id (UUID)
+- UUID id
 - String name
 - Integer priority
 - StakeholderLevel (EnumType.STRING) stakeholderLevel
