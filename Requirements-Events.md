@@ -15,9 +15,9 @@ The DTO includes the following informations:
     * Points for Impact (Map<UUID, Integer>; UUID of Impact, Integer = Point for Impact)
 
 The Eventnames are:
-* requirements/created - for a new requirements
-* requirements/updated - for an updated requirement 
-* requirements/deleted - for a deleted requirement
+* RequirementCreatedEvent - for a new requirements
+* RequirementUpdatedEvent - for an updated requirement 
+* RequirementDeletedEvent - for a deleted requirement
 
 
 
