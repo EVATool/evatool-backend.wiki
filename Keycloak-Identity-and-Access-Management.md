@@ -14,11 +14,15 @@ The import file contains the user and admin roles.
 ```
 <dependencies>
 ...
-<dependency>
-    <groupId>org.keycloak</groupId>
-    <artifactId>keycloak-spring-boot-starter</artifactId>
-    <version>12.0.2</version>
-</dependency>
+   <dependency>
+       <groupId>org.springframework.boot</groupId>
+       <artifactId>spring-boot-starter-security</artifactId>
+    </dependency>
+    <dependency>
+       <groupId>org.keycloak</groupId>
+       <artifactId>keycloak-spring-boot-starter</artifactId>
+       <version>12.0.2</version>
+   </dependency>
 ...
 </dependencies>
 ...
