@@ -7,7 +7,7 @@
         * [API Style](./ApiStyle)
         * [Keycloak Identity and Access Management](./Keycloak-Identity-and-Access-Management)
         * [Swagger Docu](./Swagger-Docu)
-        * [Setup spring database connetion](./Setup-spring-database-connetion)
+        * [Setup spring database connetion](./Setup-spring-database-connection)
         * [Database version controlling with Flyway](./Database-version-controlling-with-Flyway)
         * [Database table prefix convention](./Database-table-prefix-convention)
     * [Eventing](./Eventing)
