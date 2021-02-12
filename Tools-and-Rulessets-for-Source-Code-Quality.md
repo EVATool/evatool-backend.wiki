@@ -119,7 +119,7 @@ well as to a better readability of the source code.
 
 ## How to install SonarLint and SonarCloud
 - **SonarLint**: Install the plugin inside your IDE
-  - For IntelliJ: **File -> settings -> Plugins -> Search for SonarLint -> Install
+  - For IntelliJ: **File -> settings -> Plugins -> Search for SonarLint -> Install**
   - The plugin will always scan your code. If you want to analyze the code manually, you have multiple options inside
     the SonarLint-Console (bottom) and on the Analyze-tab on the top.
 - **SonarCloud**: The automatic SonarCloud Analyze will always start after a new push on the **main-branch**. The specific
