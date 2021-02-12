@@ -16,7 +16,7 @@ because the service is mocked.
 
 The code of the rest controller is being executed by the tests.
 
-[DimensionRestCotnroller](https://github.com/EVATool/evatool-backend/blob/main/impact/src/main/java/com/evatool/impact/application/controller/DimensionRestController.java)
+[DimensionRestController](https://github.com/EVATool/evatool-backend/blob/main/impact/src/main/java/com/evatool/impact/application/controller/DimensionRestController.java)
 
 The tests:
 
