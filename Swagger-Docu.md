@@ -92,7 +92,7 @@ String exampleObj;
 
 ### @ApiParam
 ```
-@PostRequest(/"xyz")
+@PostRequest("/xyz")
 public Example createExample(
   @ApiParam(
     name =  "example",
