@@ -2,7 +2,7 @@
 
 The best way to explaine the strategy is looking at the followed picture.
 
-
+![](https://github.com/EVATool/fae-architecture-log/blob/main/assets/loglv.png)
 
 The default LOG-Level will be WARN. 
 
