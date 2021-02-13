@@ -27,6 +27,7 @@
         * [VM vs. Docker](./VM-vs-Docker-PoC)
         * [Debugging](./Debugging)
         * [Source and Test Structure](./source-and-test-structure)
+        * [Logging Strategy](./logging)
 * Subdomains
     * [Analysis](./Analysis)
       * [Event-Specification](./Analysis-Events)
