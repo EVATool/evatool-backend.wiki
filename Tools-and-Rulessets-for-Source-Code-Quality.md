@@ -108,7 +108,7 @@ have an internal communication. For example, a project created on SonarCloud can
 send it to all developer using SonarLint with a specific repository ID.
 
 This ensures that each developer in the team uses the same rulesset and thus always runs the same tests as the other
-developers.
+developer.
 
 ## Cleaned code
 A combination of the previously mentioned code-quality tools (SonarLint and SonarCloud) leads to a general reduction as
