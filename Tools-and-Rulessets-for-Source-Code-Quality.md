@@ -103,7 +103,7 @@ The previously mentioned tools are all based on so-called Rulessets. These descr
 of error sources. In most cases, these tools offer the additional function that the user can edit these profiles according
 to his wishes. The user can add, edit and remove rules.
 
-At this point, another advantage of the tools SonarQube and SonarCloud, based on SonarLint, becomes apparent. These tools
+At this point, another advantage of the tools SonarLint and SonarCloud, based on SonarQube, becomes apparent. These tools
 have an internal communication. For example, a project created on SonarCloud can set a specific rulesset (profile) and
 send it to all developers using SonarLint with a specific repository ID.
 
