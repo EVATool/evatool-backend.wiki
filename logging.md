@@ -8,8 +8,8 @@ The default LOG-Level will be WARN.
 
 You can see that every potential harmful problem should be log on this level.
 
-If excaptions will thrown, these must be catch at the backend and will NEVER give to the frontend. The Frontend will get a code with a message that describe the problem.
-In the LOG the admin can find the full log of the excaption and more informations to understand the situation. The parameters will probably help.
+If exceptions will thrown, these must be catch at the backend and will NEVER give to the frontend. The Frontend will get a code with a message that describe the problem.
+In the LOG the admin can find the full log of the exception and more informations to understand the situation. The parameters will probably help.
 
     public void variantCreated(ApplicationEvent event) {
         try {
