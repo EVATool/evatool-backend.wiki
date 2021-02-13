@@ -105,7 +105,7 @@ to his wishes. The user can add, edit and remove rules.
 
 At this point, another advantage of the tools SonarLint and SonarCloud, based on SonarQube, becomes apparent. These tools
 have an internal communication. For example, a project created on SonarCloud can set a specific rulesset (profile) and
-send it to all developers using SonarLint with a specific repository ID.
+send it to all developer using SonarLint with a specific repository ID.
 
 This ensures that each developer in the team uses the same rulesset and thus always runs the same tests as the other
 developers.
