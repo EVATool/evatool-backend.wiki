@@ -45,3 +45,36 @@ Get User by id.
 ```
 GET:[Server URL]:[Server PORT]/user/{id}
 ```
+
+# PUT
+
+Update User by id.
+```
+PUT:[Server URL]:[Server PORT]/user/{id}
+```
+
+Update Stakeholder by id.
+```
+PUT:[Server URL]:[Server PORT]/stakeholder/{id}
+```
+
+Update Analysis by id.
+```
+PUT:[Server URL]:[Server PORT]/analysis/{id}
+```
+
+# DELETE
+Delete Analysis by id.
+```
+DELETE:[Server URL]:[Server PORT]/analysis /{id}
+```
+
+Delete Stakeholder by id.
+```
+DELETE:[Server URL]:[Server PORT]/stakeholder /{id}
+```
+
+Delete User by id.
+```
+DELETE:[Server URL]:[Server PORT]/User/{id}
+```
