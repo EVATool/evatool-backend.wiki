@@ -66,12 +66,12 @@ PUT:[Server URL]:[Server PORT]/analysis/{id}
 # DELETE
 Delete Analysis by id.
 ```
-DELETE:[Server URL]:[Server PORT]/analysis /{id}
+DELETE:[Server URL]:[Server PORT]/analysis/{id}
 ```
 
 Delete Stakeholder by id.
 ```
-DELETE:[Server URL]:[Server PORT]/stakeholder /{id}
+DELETE:[Server URL]:[Server PORT]/stakeholder/{id}
 ```
 
 Delete User by id.
