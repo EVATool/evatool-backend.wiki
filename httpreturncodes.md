@@ -9,7 +9,9 @@
 201
 
 
-400 422
+400 
+405 
+422
 
 500
 
@@ -18,5 +20,5 @@
 
 It is necessary to have a complete error handling. 
 Based on the decision of authentication, error handling regarding authentication is managed by keycloak.
-All other possible exceptions need to be catched, and a corresponding http error code needs to be send to the client. 
+All other possible exceptions need to be handled
 
