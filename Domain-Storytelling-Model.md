@@ -10,6 +10,8 @@ Mentionable advanteges are:
 
 ## Result
 
+As a result we get two models.
+
 ### Domain Model consultant only
 
 ![Domain Model - Domain Storytelling](assets/domain_model_v3_berater_only.jpg)
