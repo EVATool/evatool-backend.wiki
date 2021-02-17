@@ -1,7 +1,12 @@
 ## General Information
 
-TBD
-
+Domain Storytelling will be used to create a Big Picture.
+Mentionable advanteges are:
+* Team will have the same understanding of the domain
+* Gaps are closed
+* Generating a ubiquitious language
+* Identify weaknesses
+* Requirements are identified
 
 ## Result
 
