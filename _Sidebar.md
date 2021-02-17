@@ -26,6 +26,7 @@
         * [API Testing](./DevOps-API-Testing)
         * [Repo structure](./Repo-structure)
         * [Tools and Rulessets for Source Code Quality](./Tools-and-Rulessets-for-Source-Code-Quality)
+        * [Sonarcloud Quality Gates](./Sonarcloud-Quality-Gates)
         * [VM vs. Docker](./VM-vs-Docker-PoC)
         * [Debugging](./Debugging)
         * [Source and Test Structure](./source-and-test-structure)
