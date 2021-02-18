@@ -1,4 +1,4 @@
-A MySql server is required. The server can be downloaded and installed at: [https://www.mysql.com/de/](https://www.mysql.com/de/). 
+A MySQL server is required. The server can be downloaded and installed at: [https://www.mysql.com/de/](https://www.mysql.com/de/). 
 
 To connect the application to the MySQL server the MySQL dependency is needed. These can be added in the pom.xml.
 ### pom.xml
@@ -10,7 +10,7 @@ To connect the application to the MySQL server the MySQL dependency is needed. T
 ```
 
 Configure application.properties to connect to your database.
-An example for a MySQL 
+An example for a MySQL:
 ### application.properties
 ```
 spring.jpa.hibernate.ddl-auto=none

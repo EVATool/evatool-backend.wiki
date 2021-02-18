@@ -14,11 +14,15 @@ The import file contains the user and admin roles.
 ```
 <dependencies>
 ...
-<dependency>
-    <groupId>org.keycloak</groupId>
-    <artifactId>keycloak-spring-boot-starter</artifactId>
-    <version>12.0.2</version>
-</dependency>
+   <dependency>
+       <groupId>org.springframework.boot</groupId>
+       <artifactId>spring-boot-starter-security</artifactId>
+    </dependency>
+    <dependency>
+       <groupId>org.keycloak</groupId>
+       <artifactId>keycloak-spring-boot-starter</artifactId>
+       <version>12.0.2</version>
+   </dependency>
 ...
 </dependencies>
 ...
@@ -57,6 +61,42 @@ Required values:
 - **keycloak.credentials.secret**: 
 - **keycloak.auth-server-url**: This property allows the application to know where the authentication server is located.
 
+## Secure Keycloak properties
+To protect the keycloak.credentials.secret from public access it should be stored externally in a file. 
+Using operating system permissions, it is possible to grant read access only to the specific application. This means that the client_secret can only be read by the application with a permission. 
+An example is shown in the code below. This reads the text file located in the ./private/ folder and adds it to SpringApplication as DefaultProperties. The text file contains the above properties.
+```
+@SpringBootApplication
+public class ToolApp {
+
+    public static void main(String[] args) {
+
+        SpringApplication springApplication = new SpringApplication(EvaToolApp.class);
+
+        Properties properties = new Properties();
+        putKeyCloakProperties(properties);
+        springApplication.setDefaultProperties(properties);
+        springApplication.run(args);
+    }
+
+    private static void putKeyCloakProperties(Properties properties) {
+
+        String fileName = "./private/keycloaksecret.txt";
+        StringBuilder resultStringBuilder = new StringBuilder();
+        try (BufferedReader br = new BufferedReader(new FileReader(fileName, StandardCharsets.UTF_8))) {
+            String line;
+            while ((line = br.readLine()) != null) {
+                System.out.println(line.split("=")[0].trim()+""+line.split("=")[1].trim());
+                properties.put(line.split("=")[0].trim(),line.split("=")[1].trim()); ;
+            }
+        }
+        catch (IOException e) {
+            e.printStackTrace();
+        }
+    }
+}
+```
+
 ---
 ### KeycloakSecurityConfig.java
 ```
@@ -90,6 +130,8 @@ public class KeycloakSecurityConfig extends KeycloakWebSecurityConfigurerAdapter
         return new KeycloakSpringBootConfigResolver();
     }
 }
+
+
 ```
 - configureGlobal: Registers the KeycloakAuthenticationProvider with the authentication manager.
 - sessionAuthenticationStrategy: Defines the session authentication strategy.
@@ -97,6 +139,9 @@ public class KeycloakSecurityConfig extends KeycloakWebSecurityConfigurerAdapter
 - EnableGlobalMethodSecurity: The jsr250Enabled property allows us to use the @RoleAllowed annotation. We’ll explore more about this annotation in the next section.
 
 Soruce: [Securing Spring Boot REST APIs with Keycloak](https://medium.com/devops-dudes/securing-spring-boot-rest-apis-with-keycloak-1d760b2004e)
+
+### How to handle Keycloak in development mode
+The easy way is to comment out the annotation **@EnableGlobalMethodSecurity(jsr250Enabled = true)** it is located in the class KeycloakSecurityConfig.java.
 
 ---
 ### ExampleController.java
@@ -165,6 +210,7 @@ curl --location --request POST 'http://localhost:8080/auth/realms/{realmName}/pr
 --data-urlencode 'username=<USERNAME>' \
 --data-urlencode 'password=<PASSWORD>'
 ```
+
 
 The response from Keycloak comes back as a Json. The Json contains access and meta information. 
 ### Response access_token
