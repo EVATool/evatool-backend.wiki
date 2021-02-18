@@ -3,7 +3,7 @@
 ![Event Publisher Listener](assets/devops-event-testing.png)
 
 Events can be tested within the spring framework. The following shows a small example how to test events by both:
-- validating that the desired events are published, and received by the desired listeners the correct amount of times
+- validating that the desired events are published, and received by the corresponding listeners the correct amount of times
 - validating the correct execution of code in the components (preprocessing in publisher, event - execution in listener)
 
 There are three classes required:
@@ -11,7 +11,7 @@ There are three classes required:
 - a Publisher that publishes the event
 - a Listener that receives the event that it listens for
 
-## Testing Synchronous Events
+## Testing Synchronous Events (Deprecated, see Testing Asynchronous Events below)
 
 StakeholderInsertedEvent.java
 
@@ -112,37 +112,20 @@ Mocked and Autowired instances of one class cannot exist within the same test cl
 
 Two things need to be changed in order to make the events asynchronous
 - Add an asynchronous spring configuration
-- call *Thread.sleep* in the tests of the Event
+- Create a synchronous spring configuration in order to unit test the events synchronously
 
-The asynchronous spring configuration:
+The asynchronous spring event configuration:
 
-```
-@Configuration
-public class AsynchronousSpringEventsConfig {
-    @Bean(name = "applicationEventMulticaster")
-    public ApplicationEventMulticaster simpleApplicationEventMulticaster() {
-        var eventMulticaster = new SimpleApplicationEventMulticaster();
-        eventMulticaster.setTaskExecutor(new SimpleAsyncTaskExecutor());
-        return eventMulticaster;
-    }
-}
-```
+[Asynchronous Event Configuration](https://github.com/EVATool/evatool-backend/blob/main/global/src/main/java/com/evatool/global/config/AsyncConfiguration.java)
 
-This turns all communication to asynchronous. This is acceptable because all events will be asynchronous. If you want to temporarily
-disable asynchronous events and switch back to synchronous events, just comment the *@Configuration* annotation.
+Adding an asynchronous configuration will make all events asynchronous. This is OK, becuase this is the desired behavior.
 
-A test that works for asynchronous events also works for synchronous events. This is not true vice versa. An asynchronous event test
-looks like this.
+The synchronous spring event configuration:
 
-```
-@Test
-public void testOnApplicationEvent_PublishEvent_ReceivesPublishedEventOnce() throws InterruptedException {
-    var stakeholder = getStakeholder();
-    publisher.onStakeholderInserted(stakeholder);
-    Thread.sleep(100);
-    verify(listener, times(1)).onApplicationEvent(any(StakeholderInsertedEvent.class));
-}
-```
+[Synchronous Event Configuration](https://github.com/EVATool/evatool-backend/blob/main/global/src/main/java/com/evatool/global/config/NonAsyncConfiguration.java)
 
-The additions are the *throws InterruptedException* method signature and the call of *Thread.sleep(100);*. The time the thread 
-has to sleep for the test to pass might depend on the workload of the listener.
+To test the events synchronously, just add *@ActiveProfiles(profiles = "non-async")* to the test class as shown here:
+
+[Synchronous Event Tests](https://github.com/EVATool/evatool-backend/blob/main/impact/src/test/java/com/evatool/impact/domain/event/stakeholder/ImpactStakeholderCreatedEventListenerTest.java)
+
+[Synchronous Event Mock Tests](https://github.com/EVATool/evatool-backend/blob/main/impact/src/test/java/com/evatool/impact/domain/event/stakeholder/ImpactStakeholderCreatedEventListenerMockTest.java)
