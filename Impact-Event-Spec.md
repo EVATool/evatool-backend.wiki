@@ -1,6 +1,7 @@
 # Impact Event Specification
 
 ## Events
+
 We publish events such as:
 | Entity | Create | Update | Delete |
 |:-:|:-:|:-:|:-:|
@@ -8,7 +9,9 @@ We publish events such as:
 | Dimension | ✅ | ✅ | ✅ |
 
 ## Events payload
+
 ### Impact (JSON)
+
 We send this object and provide the following attributes:
 - String id (UUID)
 - String stakeholderId (UUID)
@@ -17,6 +20,7 @@ We send this object and provide the following attributes:
 - String description
 
 ### Dimension (JSON)
+
 We send this object and provide the following attributes:
 - String id (UUID)
 - String name

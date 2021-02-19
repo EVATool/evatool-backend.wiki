@@ -19,7 +19,8 @@ Show what the server must provide/have installed
 - Enter private key in GitHub Secrets
 - Make sudo -i executable without password
 - Install docker
-- Install Java
+
+If docker stop is not allowed (persmission denied): sudo aa-remove-unknown
 
 ## GitHub Action
 
