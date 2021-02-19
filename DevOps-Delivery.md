@@ -15,9 +15,17 @@ Show what must be done in GitHub (secrets)
 TODO:
 Show what the server must provide/have installed
 
-- Generate SSH Private key without passphrase
+- Generate Private SSH key without passphrase
+- Enter private key in GitHub Secrets
+- Make sudo -i executable without password
+- Install docker
+- Install Java
 
-## GitHub Actions
+## GitHub Action
 
 TODO:
 Show the GitHub Action and explain step by step what it does
+
+## Future of the Project
+
+Maybe create dev environment (server + GitHub branch) for testing new deploy code
