@@ -17,7 +17,6 @@
         * [Domain Storytelling Guidelines](./Domain-Storytelling-Guidelines)
         * [Domain Storytelling Model](./Domain-Storytelling-Model) 
         * [Communication Pattern](./Communication-Pattern-is-Full-Payload)
-        * [Event Structure](./eventstructure)
     * [DevOps](./DevOps)
         * [Delivery](./DevOps-Delivery)
         * [Testing Automation with GitHub Actions](./DevOps-Testing-Automation-with-GitHub-Actions)
