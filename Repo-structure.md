@@ -2,30 +2,36 @@
 
 The structure of the repo is oriented by the "Modulith" architecture.
 
-There will be a main project with a parent pom and root src-folder. This folder only allowed to cointains classes which are used in more than two subdomains and nobody of this subdomains are the owner of this class.
-
-Every subdomain have a folder next to the src-folder. This folder are capsuled projects with there own pom. The folder contains all classes which the subdomain owns and have change rigths.
+There will be a main project with a pom and root src-folder. 
+Every subdomain have a folder into the src-folder. In the image at the position "src-folder for every domain". The folder contains all classes which the subdomain owns and have change rigths.
 
 The structure looks like these:
 
 evatool-backend
+> src
 
-> analysis
+> > main
 
-> evatoolapp (module with Main-Class and dependencies to other domain modules)
+> > > java
 
-> impact
+> > > > com.evatool
 
-> requirements
+> > > > > src-folder for every domain
 
-> variants
+> > > > > Main-Class
 
-pom.xml (root)
+> > > resources
+
+> > test
+
+> > > java
+
+> > > > test-folder for every domain
+
+pom.xml
 
 .gitignore
 
 LICENSE
 
 README.md
-
-...
