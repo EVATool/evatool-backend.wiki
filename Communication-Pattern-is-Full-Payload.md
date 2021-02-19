@@ -12,7 +12,7 @@ For the Project “**Full-Payload**” was chosen. The main reason behind the de
 
 ## Example
 
-This is an example JSON for the variant subdomain. It shows that the actual  information is transmitted in the payload. For the objects Stakeholder, Requierement, Analysis and Subvariant only the identifier (UUID) should be referenced in the payload.  
+This is an example JSON for the variant subdomain. It shows that the actual  information is transmitted in the payload. For the objects Stakeholder, Requirement, Analysis and Subvariant only the identifier (UUID) should be referenced in the payload.  
 
 ```json
 [
@@ -34,7 +34,7 @@ This is an example JSON for the variant subdomain. It shows that the actual  inf
                 {"analysisId" : "UUID"},
                 {"analysisId" : "UUID"}
             ],
-            "requierment" : {
+            "requirement" : {
                 "requirementId" : "UUID"
             }
         }

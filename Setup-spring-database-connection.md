@@ -14,7 +14,7 @@ An example for a MySQL:
 ### application.properties
 ```
 spring.jpa.hibernate.ddl-auto=none
-spring.datasource.url=jdbc:mysql://localhost:3306/todo_example
+spring.datasource.url=jdbc:mysql://localhost:3306/database_example
 spring.datasource.username=todouser
 spring.datasource.password=YOUR_PASSWORD
 ```
