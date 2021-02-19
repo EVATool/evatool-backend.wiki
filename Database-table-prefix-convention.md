@@ -21,7 +21,7 @@ Example:
 
 ```
 @Entity
-@Table(name = "REGISTRATION_USERS")
+@Table(name = "USERS")
 public class User {
 	@Id
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
