@@ -27,7 +27,7 @@ If *docker stop* is not allowed (persmission denied) *sudo aa-remove-unknown* mi
 ## GitHub Action
 
 The [GitHub Action](https://github.com/EVATool/evatool-backend/blob/main/.github/workflows/main_deploy_job.yml) can be
-broken down in to steps:
+broken down into steps:
 
 - Create an executable jar via *mvn -B clean install --file pom.xml*
 - Transfer the Dockerfile, deploy.sh script and jar onto the remote server (with the GitHub Action garygrossgarten/github-action-scp@release)
