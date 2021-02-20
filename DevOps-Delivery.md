@@ -2,31 +2,77 @@
 
 ## Procedure
 
-TODO:
-Explain how things are executed in general...
+The build pipeline build and tests the project and generates a jar file. This file, when executed, is the spring application.
+When the main branch changes, this pipeline is activated and the newest version of the server is deployed onto the remote server.
 
 ## GitHub Setup
 
-TODO:
-Show what must be done in GitHub (secrets)
+The GitHub Action required for deploying the app into the server and running it required several securely stored parameters:
+
+- HOST: The url or ip address of the remote server
+- PORT: The port that allows ssh communication
+- USER: The username on the remote machine
+- SSH_PRIVATE_KEY: The private ssh key for the user to allow access
+
+A password is not required.
 
 ## Server Setup
 
-TODO:
-Show what the server must provide/have installed
+The server needs to have docker installed and the installation requries some adjustments (one time setup).
+Because sudo rights cannot be obtained without a terminal (and GitHub Actions do not access via a terminal)
+The docker installation must be amended to allow non-sudo user execution.
 
-- Generate Private SSH key without passphrase
-- Enter private key in GitHub Secrets
-- Make sudo -i executable without password
-- Install docker
-
-If docker stop is not allowed (persmission denied): sudo aa-remove-unknown
+If *docker stop* is not allowed (persmission denied) *sudo aa-remove-unknown* might solve the problem.
 
 ## GitHub Action
 
-TODO:
-Show the GitHub Action and explain step by step what it does
+The [GitHub Action](https://github.com/EVATool/evatool-backend/blob/main/.github/workflows/main_deploy_job.yml) can be
+broken down in to steps:
+
+- Create an executable jar via *mvn -B clean install --file pom.xml*
+- Transfer the Dockerfile, deploy.sh script and jar onto the remote server (with the GitHub Action garygrossgarten/github-action-scp@release)
+- Execute the deploy.sh script on the remote server (with the GitHub Action appleboy/ssh-action@master)
+
+### The Dockerfile
+
+```
+FROM openjdk:11-jdk-slim
+VOLUME /tmp
+ARG JAR_FILE=evatoolapp.jar
+COPY ${JAR_FILE} evatoolapp.jar
+ENTRYPOINT ["sh", "-c", "java ${JAVA_OPTS} -jar /evatoolapp.jar ${0} ${@}"]
+```
+
+The Dockerfile is used by the docker commands in the deploy.sh script.
+
+### The deploy.sh Script
+
+The most important scrip snippets are:
+
+```
+docker build -t evatoolapp_image /home/evauser/evatool
+```
+
+The image that is later run is being rebuild. The Dockerfile is used by this command.
+
+```
+docker stop evatoolapp_container
+```
+
+The currently running container is stopped. This technically creates a downtime of the application
+but only for a few seconds.
+
+```
+docker run --name evatoolapp_container -d --rm -p 443:8080 evatoolapp_image --server.port=8080
+```
+
+The previously created docker image is run in a detached (-d) container. The ports (-p) are exposed and
+the container will be automatically removed when stopped (--rm).
 
 ## Future of the Project
 
-Maybe create dev environment (server + GitHub branch) for testing new deploy code
+The build pipeline might be expanded on in the future. A dev_deploy environmen (on server and with a separate branch)
+should be created to test new deployment code.
+
+Note: If commands in the deploy.sh script fail, the GitHub Action will not be marked with a red cross as failed.
+But their output can be inspected manually in the action on GitHub.
