@@ -53,7 +53,7 @@ The most important scrip snippets are:
 docker build -t evatoolapp_image /home/evauser/evatool
 ```
 
-The image that is later run is being rebuild. The Dockerfile is used by this command.
+The image that is later run is being build (or rebuild). The Dockerfile is used by this command.
 
 ```
 docker stop evatoolapp_container
@@ -74,5 +74,8 @@ the container will be automatically removed when stopped (--rm).
 The build pipeline might be expanded on in the future. A dev_deploy environmen (on server and with a separate branch)
 should be created to test new deployment code.
 
-Note: If commands in the deploy.sh script fail, the GitHub Action will not be marked with a red cross as failed.
-But their output can be inspected manually in the action on GitHub.
+Notes:
+
+- If commands in the deploy.sh script fail, the GitHub Action will not be marked with a red cross as failed.
+But their output can be inspected manually in the action on GitHub
+- The jar file should be zipped and extracted

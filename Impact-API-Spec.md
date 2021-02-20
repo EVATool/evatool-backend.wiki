@@ -41,6 +41,15 @@ GET:[Server URL]:[Server PORT]/dimensions?type=[type]
 * Request: *String type* (Enum as String)
 * Response: *list of Dimension-DTO's with type*
 
+### Read dimension types
+```  
+GET:[Server URL]:[Server PORT]/dimensions/types
+```
+* Request: *empty*
+* Response: *list of Dimension types*
+
+This is a utility for the front end
+
 ## POST
 
 ### Create a new impact
