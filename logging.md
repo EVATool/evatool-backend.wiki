@@ -4,7 +4,7 @@ The best way to explaine the strategy is looking at the followed picture.
 
 ![](https://github.com/EVATool/fae-architecture-log/blob/main/assets/loglv.png)
 
-The default console LOG-Level will be WARN. 
+The default console LOG-Level will be WARN. If you change the LEVEL to another, the application maybe will run slower or faster. 
 You can see that every potential harmful problem should be log on this level.
 
 If exceptions will thrown, these must be catch at the backend and will NEVER give to the frontend. The Frontend will get a code with a message that describe the problem.
