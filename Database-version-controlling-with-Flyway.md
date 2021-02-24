@@ -123,7 +123,7 @@ INSERT INTO REGISTRATION_USERS(username, first_name, last_name,email,mobile) VAL
 To avoid problems with a database versioning with multiple branches, the versioning number is time-stamped.
 
 Example for our project:
-V_<span style="color:#ffb42b">3</span>_<span style="color:#2b76ff">13</span> _<span style="color:#6cbd1f">145</span> _<span style="color:#b42bff">2020_07_08_11_10</span> __<span style="color:#2bffcf">fix_column_lengths</span>.sql
+V<span style="color:#ffb42b">3</span>.<span style="color:#2b76ff">13</span>.<span style="color:#6cbd1f">145</span> .<span style="color:#b42bff">2020.07.08.11.10</span> __<span style="color:#2bffcf">fix_column_lengths</span>.sql
 
 - <span style="color:#ffb42b">The first digits (3) means the major release.</span> 
 - <span style="color:#2b76ff">The second digits (13) means minor changes.</span> 
