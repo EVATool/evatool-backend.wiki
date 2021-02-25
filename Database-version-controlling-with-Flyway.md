@@ -132,6 +132,8 @@ V<span style="color:#ffb42b">3</span>.<span style="color:#2b76ff">13</span>.<spa
 - <span style="color:#2bffcf">At the end of the description a comment of the version is needed.</span>
 
 You can read here the meaning of the [version naming](https://flywaydb.org/documentation/concepts/migrations.html#naming). 
+Only numeric characters are allowed: Only 0..9 and . are allowed.
+
 
 "This will prevent version number conflicts from happening (I’m assuming including hours and minutes suffices for this) but creates another problem: versions will not be guaranteed to be merged back to master in order.
 
