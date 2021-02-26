@@ -17,10 +17,3 @@ Another file in the .run folder is configured to run all tests (of all modules).
 The maven lifecycle is available by either the command line (separate or in IntelliJ) or by using the UI on the right panel of IntelliJ (might be collapsed)
 
 ![Run tests Maven](assets/source-and-test-maven.png)
-
-## POM Files
-
-Dependencies that are used in all sub-modules should be moved to the parent pom-file which is located in the root directory.
-This is done to not clutter the individual pom files.
-
-![POM files](assets/source-and-test-pom.png)
