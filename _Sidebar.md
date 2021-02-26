@@ -29,7 +29,7 @@
         * [Merge-Workflow for Git](./DevOps-Merge-Workflow)  
         * [Tools and Rulessets for Source Code Quality](./Tools-and-Rulessets-for-Source-Code-Quality)
         * [Sonarcloud Quality Gates](./Sonarcloud-Quality-Gates)
-        * [VM vs. Docker](./VM-vs-Docker-PoC)
+        * [VM vs. Docker](./VM-vs-Docker)
         * [Debugging](./Debugging)
         * [Source and Test Structure](./source-and-test-structure)
         * [Logging Strategy](./logging)
