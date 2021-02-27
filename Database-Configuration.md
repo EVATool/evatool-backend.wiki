@@ -1,5 +1,9 @@
 # DB Config for two db
 
+We have to create 2 more application.properties.
+#### 1. application-dev.properties for H2
+#### 2. application-prod.properties for MySQL
+
 ### application-dev.properties
 ```
 H2 DB:
