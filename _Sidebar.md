@@ -11,7 +11,7 @@
         * [Setup spring database connetion](./Setup-spring-database-connection)
         * [Database version controlling with Flyway](./Database-version-controlling-with-Flyway)
         * [Database table prefix convention](./Database-table-prefix-convention)
-        * [Database Configuration]()
+        * [Database Configuration](./Database-Configuration)
         * [HTTP Returncodes and Error handling](./httpreturncodes)
     * [Eventing](./Eventing)
         * [Spring Eventing](./Spring-Eventing)
