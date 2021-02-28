@@ -42,7 +42,7 @@ GET:[Server URL]:[Server PORT]/dimensions?type=[type]
 * Request: *String dimensionType* (Enum with two values: "SOCIAL" and "ECONOMIC")
 * Response: *list of Dimension-DTO's*
 
-### Read dimension all types
+### Read all dimension types
 ```  
 GET:[Server URL]:[Server PORT]/dimensions/types
 ```
