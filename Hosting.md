@@ -1,5 +1,5 @@
 
-TBD
+Currently, the project uses dedicated server provided by main Stakeholder [UID](https://www.uid.com)
 
 ## Server prices
 

@@ -1,5 +1,8 @@
 # Impact API Specification
 
+### Note
+* Also, available as [swagger documentation](http://79.171.179.211:443/swagger-ui.html#!)
+
 ## REST API
 
 ## GET
@@ -17,8 +20,6 @@ GET:[Server URL]:[Server PORT]/impacts
 ```
 * Request: *empty*
 * Response: *list of Impact-DTO's*
-
-
 
 ### Read dimension by ID
 ```  
@@ -38,17 +39,15 @@ GET:[Server URL]:[Server PORT]/dimensions
 ```  
 GET:[Server URL]:[Server PORT]/dimensions?type=[type]
 ```
-* Request: *String type* (Enum as String)
-* Response: *list of Dimension-DTO's with type*
+* Request: *String dimensionType* (Enum with two values: "SOCIAL" and "ECONOMIC")
+* Response: *list of Dimension-DTO's*
 
-### Read dimension types
+### Read all dimension types
 ```  
 GET:[Server URL]:[Server PORT]/dimensions/types
 ```
 * Request: *empty*
-* Response: *list of Dimension types*
-
-This is a utility for the front end
+* Response: *list of Strings*
 
 ## POST
 
@@ -58,8 +57,6 @@ POST:[Server URL]:[Server PORT]/impacts
 ```
 * Request: *Impact-DTO*
 * Response: *Impact-DTO*
-
-
 
 ### Create a new dimension
 ```  
@@ -77,10 +74,7 @@ PUT:[Server URL]:[Server PORT]/impacts
 * Request: *Impact-DTO*
 * Response: *Impact-DTO*
 
-// do we need? `/{id}`\
-// do we use HATEOAS (self) somehow?
-
-
+// do we need? `/{id}`
 
 ### Update a dimension
 ```  
@@ -113,20 +107,20 @@ DELETE:[Server URL]:[Server PORT]/dimensions/{id}
 
 ### Impact-DTO
 
-- String id (UUID)
-- StakeholderDto stakeholder
-- DimensionDto dimension
-- double value
+- UUID id
+- StakeholderDto stakeholder (Only the ID is evaluated)
+- DimensionDto dimension (Only the ID is evaluated)
+- double value (Min: `-1.0`; Max: `1.0`)
 - String description
 
 ### Dimension-DTO
 
-- String id (UUID)
+- UUID id
 - String name
 - String type
 - String description
 
 ### Stakeholder-DTO
 
-- String id (UUID)
+- UUID id
 - String name
