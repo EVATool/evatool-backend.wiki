@@ -116,16 +116,14 @@ Two things need to be changed in order to make the events asynchronous
 
 The asynchronous spring event configuration:
 
-[Asynchronous Event Configuration](https://github.com/EVATool/evatool-backend/blob/main/global/src/main/java/com/evatool/global/config/AsyncConfiguration.java)
+[Asynchronous Event Configuration](https://github.com/EVATool/evatool-backend/blob/main/src/main/java/com/evatool/global/config/AsyncConfiguration.java)
 
 Adding an asynchronous configuration will make all events asynchronous. This is OK, becuase this is the desired behavior.
 
 The synchronous spring event configuration:
 
-[Synchronous Event Configuration](https://github.com/EVATool/evatool-backend/blob/main/global/src/main/java/com/evatool/global/config/NonAsyncConfiguration.java)
+[Synchronous Event Configuration](https://github.com/EVATool/evatool-backend/blob/main/src/main/java/com/evatool/global/config/NonAsyncConfiguration.java)
 
 To test the events synchronously, just add *@ActiveProfiles(profiles = "non-async")* to the test class as shown here:
 
-[Synchronous Event Tests](https://github.com/EVATool/evatool-backend/blob/main/impact/src/test/java/com/evatool/impact/domain/event/stakeholder/ImpactStakeholderCreatedEventListenerTest.java)
-
-[Synchronous Event Mock Tests](https://github.com/EVATool/evatool-backend/blob/main/impact/src/test/java/com/evatool/impact/domain/event/stakeholder/ImpactStakeholderCreatedEventListenerMockTest.java)
+[Synchronous Event Tests](https://github.com/EVATool/evatool-backend/tree/main/src/test/java/com/evatool/impact/domain/event/ImpactStakeholderEventListenerTest.java)
