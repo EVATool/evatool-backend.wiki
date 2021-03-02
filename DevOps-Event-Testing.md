@@ -127,3 +127,14 @@ The synchronous spring event configuration:
 To test the events synchronously, just add *@ActiveProfiles(profiles = "non-async")* to the test class as shown here:
 
 [Synchronous Event Tests](https://github.com/EVATool/evatool-backend/tree/main/src/test/java/com/evatool/impact/domain/event/ImpactStakeholderEventListenerTest.java)
+
+## Testing Event Listener disjoint
+
+If more than one team implemented a listener for an event, the other listener might cause problems when testing.
+In order to not load the other listener and test only your own code you have to add the following two annotations
+to the test class.
+
+```
+@EnableAutoConfiguration
+@ComponentScan(basePackages = {"com.evatool.<YOUR_MODULE>", "com.evatool.global"})
+```
