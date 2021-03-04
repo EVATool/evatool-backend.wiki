@@ -42,7 +42,7 @@
       * [API-Specification](./Impact-API-Spec)
       * [Event-Specification](./Impact-Event-Spec)
     * [Requirement](./DomainModelRequirements)
-      * [Events](./Requirements-Events)
+      * [Event-Specification](./Requirements-Events)
       * [API-specification](./Requirements-API-specification)
     * [Variants](./Variants)
       * [API-Specification](./Variant-API-specification)

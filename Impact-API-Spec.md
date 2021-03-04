@@ -21,6 +21,13 @@ GET:[Server URL]:[Server PORT]/impacts
 * Request: *empty*
 * Response: *list of Impact-DTO's*
 
+### Read impacts by analysis ID
+```  
+GET:[Server URL]:[Server PORT]/impacts?analysisId=[id]
+```
+* Request: *String analysisId*
+* Response: *list of Impact-DTO's*
+
 ### Read dimension by ID
 ```  
 GET:[Server URL]:[Server PORT]/dimensions/{id}
@@ -108,10 +115,15 @@ DELETE:[Server URL]:[Server PORT]/dimensions/{id}
 ### Impact-DTO
 
 - UUID id
+- AnalysisDto analysis
 - StakeholderDto stakeholder (Only the ID is evaluated)
 - DimensionDto dimension (Only the ID is evaluated)
 - double value (Min: `-1.0`; Max: `1.0`)
 - String description
+
+### Analysis-DTO
+
+- UUID id
 
 ### Dimension-DTO
 
