@@ -130,11 +130,4 @@ To test the events synchronously, just add *@ActiveProfiles(profiles = "non-asyn
 
 ## Testing Event Listener disjoint
 
-If more than one team implemented a listener for an event, the other listener might cause problems when testing.
-In order to not load the other listener and test only your own code you have to add the following two annotations
-to the test class.
-
-```
-@EnableAutoConfiguration
-@ComponentScan(basePackages = {"com.evatool.<YOUR_MODULE>", "com.evatool.global"})
-```
+Due to the new project structure, it is not possible to publish events in tests. Instead, the methods of the listener has to be called directly. This way, the non-async and sync event settings are technically not required anymore.
