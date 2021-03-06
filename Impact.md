@@ -22,7 +22,7 @@ In addition, it was determined which objects represent an entity.
 These were the basics for creating a
 [logical data model](https://en.wikipedia.org/wiki/Logical_schema).
 
-![Logical data model](assets/impact_logical_data_model_v4.png)
+![Logical data model](assets/impact_logical_data_model_v5.png)
 
 **Note:**
 The relationships between Analysis / Requirement and Impact have been identified,
