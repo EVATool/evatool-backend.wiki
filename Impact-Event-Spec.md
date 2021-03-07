@@ -16,6 +16,7 @@ We send this object and provide the following attributes:
 - String id (UUID)
 - String stakeholderId (UUID)
 - String dimensionId (UUID)
+- String analysisId (UUID)
 - double value
 - String description
 
