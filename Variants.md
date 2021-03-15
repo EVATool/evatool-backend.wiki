@@ -13,7 +13,7 @@ Some adjustments and analysis were made for the domain model.
 
 In addition to the data from the Excel sheet, the data was enriched with wireframes.
 
-![Wireframe - Variant](assets\variant_wireframe.png)
+![Wireframe - Variant](assets/variant_wireframe.png)
 
 ## Domain Model Variant
 This is the fourth iteration of the variant domain model. 
