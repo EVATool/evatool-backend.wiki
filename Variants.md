@@ -19,6 +19,6 @@ In addition to the data from the Excel sheet, the data was enriched with wirefra
 This is the fourth iteration of the variant domain model. 
 It contains entities of the other groups ([Analysis](./Analysis) / [Requirement](./DomainModelRequirements)), which are simplified here. 
 
-![Domain Model - Variant](assets/Domain_Model_Variant_v4.png)
+![Domain Model - Variant](assets/Domain_Model_Variant_v5.png)
 
 The domain model was used as basis for the Variant data structure.
