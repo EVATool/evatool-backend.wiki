@@ -68,11 +68,6 @@ GET:[Server URL]:[Server PORT]/values/{analysisId}
 
 # PUT
 
-Update User by id.
-```
-PUT:[Server URL]:[Server PORT]/user/{id}
-```
-
 Update Stakeholder by id.
 ```
 PUT:[Server URL]:[Server PORT]/stakeholder/{id}
