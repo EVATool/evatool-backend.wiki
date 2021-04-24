@@ -30,7 +30,7 @@ We send this object and provide the following attributes:
 - Stakeholder/deleted - for a deleted stakeholder
 
 
-### Value (JSON)
+### Value
 
 We send this object and provide the following attributes:
 - UUID id
@@ -40,3 +40,8 @@ We send this object and provide the following attributes:
 - Analysis analysis 
 - Boolean archived
 
+
+**Eventnames**  
+- Values/created - for a created value
+- Values/updated - for a updated value
+- Values/deleted - for a deleted value
