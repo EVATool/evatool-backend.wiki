@@ -1,2 +1,2 @@
 ## Domain Model Analysis
-![Domain Model - Analysis](assets/DomainModel_Analysisv2.png)
+![Domain Model - Analysis](assets/Domain_Model_Analysis.png)
