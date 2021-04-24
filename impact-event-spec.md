@@ -6,7 +6,6 @@ We publish events such as:
 | Entity | Create | Update | Delete |
 |:-:|:-:|:-:|:-:|
 | Impact | ✅ | ✅ | ✅ |
-| Dimension | ✅ | ✅ | ✅ |
 
 ## Events payload
 
@@ -14,16 +13,9 @@ We publish events such as:
 
 We send this object and provide the following attributes:
 - String id (UUID)
-- String stakeholderId (UUID)
-- String dimensionId (UUID)
-- String analysisId (UUID)
 - double value
 - String description
-
-### Dimension (JSON)
-
-We send this object and provide the following attributes:
-- String id (UUID)
-- String name
-- String type
-- String description
+- String valueEntityId (UUID)
+- String stakeholderId (UUID)
+- String analysisId (UUID)
+- String guiID
