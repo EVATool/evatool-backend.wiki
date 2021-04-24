@@ -5,15 +5,15 @@ The domain Analyse offer several API specification.
 # POST
 Create a Analyse.
 ```
-POST:[Server URL]:[Server PORT]/addAnalyse
+POST:[Server URL]:[Server PORT]/addAnalyse/{analysisDTO}
 ```
 Create a Stakeholder.
 ```
-POST:[Server URL]:[Server PORT]/addStakeholder
+POST:[Server URL]:[Server PORT]/addStakeholder/{stakeholderDTO}
 ```
-Create a User.
+Create a Value.
 ```
-POST:[Server URL]:[Server PORT]/addUser
+POST:[Server URL]:[Server PORT]//values/{valueDto}
 ```
 
 # GET
@@ -36,14 +36,34 @@ Get Stakeholder by id.
 GET:[Server URL]:[Server PORT]/stakeholder/{id}
 ```
 
-Get all User.
+Get Stakeholder by Level.
 ```
-GET:[Server URL]:[Server PORT]/user
+GET:[Server URL]:[Server PORT]/stakeholder/levels
 ```
 
-Get User by id.
+Get Stakeholder by Analysis.
 ```
-GET:[Server URL]:[Server PORT]/user/{id}
+GET:[Server URL]:[Server PORT]/stakeholders/{analysisId}
+```
+
+Get Values by id.
+```
+GET:[Server URL]:[Server PORT]/values/{id}
+```
+
+Get all Values as List.
+```
+GET:[Server URL]:[Server PORT]/values
+```
+
+Get Values by type.
+```
+GET:[Server URL]:[Server PORT]/values/types
+```
+
+Get Values by Analysis.
+```
+GET:[Server URL]:[Server PORT]/values/{analysisId}
 ```
 
 # PUT
@@ -63,6 +83,11 @@ Update Analysis by id.
 PUT:[Server URL]:[Server PORT]/analysis/{id}
 ```
 
+Update Valueby with valueDto.
+```
+PUT:[Server URL]:[Server PORT]//values/{valueDto}
+```
+
 # DELETE
 Delete Analysis by id.
 ```
@@ -74,7 +99,7 @@ Delete Stakeholder by id.
 DELETE:[Server URL]:[Server PORT]/stakeholder/{id}
 ```
 
-Delete User by id.
+Delete Value by id.
 ```
-DELETE:[Server URL]:[Server PORT]/User/{id}
+DELETE:[Server URL]:[Server PORT]/values/{id}
 ```
