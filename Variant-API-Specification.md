@@ -22,7 +22,17 @@ Read all variants
 ```  
 GET:[Server URL]:[Server PORT]/variants 
 ```
+
+Read all variants by Analysis Id 
+
+**Success**: 200
+**Failure**: 404
+
+```  
+GET:[Server URL]:[Server PORT]/variants?analysisId={Id}
+```
 Read a specific variant
+
 
 **Success**: 200
 **Failure**: 404
@@ -30,6 +40,8 @@ Read a specific variant
 ``` 
 GET:[Server URL]:[Server PORT]/variants/{id} 
 ```
+
+
 
 ### PUT
 
@@ -39,7 +51,7 @@ Update a specific variant
 **Failure**: 404
 
 ``` 
-PUT:[Server URL]:[Server PORT]/variants/{id}
+PUT:[Server URL]:[Server PORT]/variants
 ```
 
 ### DELETE
