@@ -30,7 +30,7 @@ We send this object and provide the following attributes:
 - Stakeholder/deleted - for a deleted stakeholder
 
 
-### Impact (JSON)
+### Value (JSON)
 
 We send this object and provide the following attributes:
 - UUID id
