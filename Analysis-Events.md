@@ -29,3 +29,14 @@ We send this object and provide the following attributes:
 - Stakeholder/updated - for a updated stakeholder
 - Stakeholder/deleted - for a deleted stakeholder
 
+
+### Impact (JSON)
+
+We send this object and provide the following attributes:
+- UUID id
+- String name
+- String type
+- String description
+- Analysis analysis 
+- Boolean archived
+
