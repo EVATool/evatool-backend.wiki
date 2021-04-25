@@ -35,7 +35,7 @@
         * [Debugging](./Debugging)
         * [Source and Test Structure](./source-and-test-structure)
         * [Logging Strategy](./logging)
-* Subdomains
+* [Subdomains](./Subdomains)
     * [Analysis](./Analysis)
       * [Event-Specification](./Analysis-Events)
       * [API-Specification](./Analysis-API-Specification)
