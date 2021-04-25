@@ -1,0 +1,1 @@
+![Wireframe](assets/bounded-context-map.png)
