@@ -28,6 +28,7 @@ The graphic shows a deviation from the initial model above, as in the course of 
 
 ![Logical data model](assets/impact_logical_data_model_v5.png)
 
+The complete context map can be found [here](./Subdomains).
 
 **Note:**
 The relationships between Analysis / Requirement and Impact have been identified,
